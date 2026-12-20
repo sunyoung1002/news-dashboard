@@ -1,6 +1,6 @@
 {
   "mode": "official",
-  "updatedAt": "2026-12-19 20:44",
+  "updatedAt": "2026-12-20 08:55",
   "items": [
     {
       "month": "2026-08",
@@ -186127,30 +186127,10 @@
       "processingResult": "",
       "summary": "국가 균형발전과 국민의 복리 증진에 기여하기 위하여 종전의 전라남도와 광주광역시를 각각 폐지하고, 전남광주통합특별시를 설치하는 등의 내용으로 「전남광주통합특별시 설치를 위한 특별법」이 제정ㆍ시행(2026. 시행)됨에 따라, 지방자치단체 및 지방자치단체의 장의 범위에 각각 ‘통합특별시’ 및 ‘통합특별시장’을 명시하는 등 통합특별시의 출범에 따른 지방행정체제 개편 사항을 체계적으로 반영하려는 것임(안 제6조의2제1항 및 제16조제2항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EF5EBB19C60540838A56014DCAF080",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "정무위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -188023,36 +188003,10 @@
       "processingResult": "",
       "summary": "제안이유 현행법은 강원특별자치도의 지역적 특성과 여건에 맞는 규제혁신 및 자치권 강화를 위하여 제49조부터 제52조까지는 농촌활력촉진지구 지정, 농업진흥지역 관련 특례, 농지전용허가 등에 관한 특례, 제64조부터 제68조까지는 환경영향평가, 소규모 환경영향평가, 자연경관영향협의, 기후변화영향평가 및 환경보건 등에 관한 특례를 규정함. 환경영향평가 및 소규모 환경영향평가에 도입된 심층평가와 신속평가의 대상ㆍ절차 규정을 반영함(안 제64조 및 제65조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D6AB34D016164EED943DBCD1FB052A",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -190401,36 +190355,10 @@
       "processingResult": "",
       "summary": "특히 첨단기술 분야는 고도의 전문성과 오랜 기간 축적된 지식과 연구 경험이 중요한 만큼 탁월한 교육ㆍ연구 역량을 갖춘 인재가 정년 이후에도 그 전문성을 발휘할 수 있는 제도적 기반을 마련할 필요가 있음. 첨단기술 분야에서 탁월한 업적이 있는 사람을 겸임교원등으로 임용하는 경우에는 정년에 관한 규정을 준용하지 아니하도록 하고, 그 임용기간은 5년의 범위에서 학칙으로 정하도록 함으로써 첨단기술 분야의 우수 인재를 확보하고 교육ㆍ연구 발전을 도모하려는 것임(안 제17조제4항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E5BE36F225F745C0BD4B16441EA3D7",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "교육위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "교육위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -192331,30 +192259,10 @@
       "processingResult": "",
       "summary": "현행법은 사업주로 하여금 근로자의 정년을 60세 이상으로 정하도록 하고, 고용노동부장관이 정년퇴직자를 재고용 또는 고용안정에 필요한 조치를 시행하는 사업주에게 필요한 지원을 할 수 있도록 하고 있음. 연금제도와 노동시장의 구조적 변화를 살펴볼 때, 고령자의 안정적 고용보장을 위한 제도적 장치가 시급하다는 지적이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_T2S5Q0Q4M2N9L1K1K3I4J5R7S8Q2Q1",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -193583,36 +193491,10 @@
       "processingResult": "",
       "summary": "현행법은 구ㆍ시ㆍ군선거관리위원회을 관할위원회로 하여 공공단체등의 위탁선거를 관리하도록 규정함. 최근 제9회 전국동시지방선거에서 발생한 투표용지 부족 사태의 원인으로 구ㆍ시ㆍ군선거관리위원회의 선거관리 능력 부족에 있다는 지적이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2V6T0S7S0A6A1Z7A2Y6Y5X8S1T6S0",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -193721,36 +193603,10 @@
       "processingResult": "",
       "summary": "제안이유 현행법은 공동주택 내 부당한 출입제한 행위에 대하여 법률로 구체적으로 규율하지 아니하고 있고, 동법 시행령은 관리규약의 준칙에 입주자등이 아닌 자의 기본적인 권리를 침해하는 사항을 포함하지 못하도록 하고 있으나, 준칙은 입주자등이 관리규약을 정할 때 참조하는 기준에 불과하여, 입주자대표회의의 의결이나 관리주체의 조치로 배송종사자의 출입을 임의로 막는 경우 이를 직접 금지하고 시정할 명확한 법률상 근거가 부족함. 입주자등, 입주자대표회의 및 관리주체가 정당한 사유 없이 배송종사자와 그 차량의 출입ㆍ통행 등을 제한하지 못하도록 하고, 안전 등을 위하여 제한하는 경우에도 관리규약에 따라 필요한 최소한의 범위에서 하되 합리적인 이유 없는 차별과 불필요한 전면 금지를 하지 못하도록 하며, 제한하는 경우에는 그 내용을 게시하고 배송종사자의 추가 부담을 줄이는 조치를 하도록 하는 한편, 배송종사자 등의 신고에 따라 지방자치단체의 장이 조사하고 시정을 명하도록 하려는 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F1F6ADE05B3C48889552F1698BAD31",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -194475,36 +194331,10 @@
       "processingResult": "",
       "summary": "국ㆍ공립 대학들은 경직된 정년 제도로 인해 지식경제 시대로의 전환에 따른 세계적인 연구 및 강의 인력 유치 경쟁에서 어려움을 겪고 있음. 고령화 사회에서 뛰어난 연구 역량을 보유한 교수들이 정년에 도달했다는 이유만으로 연구 지원을 받지 못하는 상황은 연구의 지속성을 저해하고 국가적 손실로 이어질 수 있다는 문제점이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2F5D0E4C2D9L1J4K5I4J3H3H0P0Q4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "교육위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "교육위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -194613,36 +194443,10 @@
       "processingResult": "",
       "summary": "한편, 2021년 제정된 「생활물류서비스산업발전법」은 소화물배송대행서비스종사자의 보험료 부담을 완화하고 교통사고 피해자를 보호하기 위하여 공제조합의 설립 및 공제사업의 근거를 마련하였고, 이에 따라 국토교통부장관의 인가를 받아 설립된 공제조합이 국토교통부장관의 승인을 받은 공제약관에 따라 피해자의 치료비 전액과 손해배상금 전액을 보상하는 공제를 운영하고 있음. 특례 대상이 법률에 열거되어 있어 새로운 보험 또는 공제가 마련될 때마다 법률 개정이 필요한 실정임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5576AA795F7B4066BCD23769E347BA",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -195395,36 +195199,10 @@
       "processingResult": "",
       "summary": "아울러 병원의 관리ㆍ운영 및 위탁사업 수행과 관련하여 발생하는 사건ㆍ사고에 대해 민ㆍ형사상 책임을 부담하는 등 병원 운영 전반에 대한 경영책임을 지고 있음. 병원 운영의 중요사항을 의결하는 이사회의 의장은 국립소방병원장으로 되어 있어, 수탁기관이 경영책임에 상응하는 실질적인 운영 권한을 행사하고 경영 전문성을 의사결정에 반영할 제도적 장치가 마련되어 있지 않음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_64277A6408D84220948A8E13C66238",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -195449,36 +195227,10 @@
       "processingResult": "",
       "summary": "단순히 사업을 포괄적으로 승계하였다는 이유만으로 제2차 납부의무를 부과하는 것은 책임 귀속의 정당성 측면에서 과도한 측면이 있다는 지적이 있음. 실제로 국세의 경우 제2차 납세의무를 부담하는 사업양수인의 범위를 특수관계인 또는 조세회피 목적이 인정되는 경우 등으로 한정하고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_11FDC5AB3F3141B9A333AA9833747D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -195839,36 +195591,10 @@
       "processingResult": "",
       "summary": "체육행사개최자는 안전관리비를 체육 행사 비용에 계상하고, 안전관리계획의 이행을 위한 용도로만 사용하도록 함(안 제13조의7 신설). 체육행사 안전관리 점검 업무를 하는 안전재단의 임직원 중 공무원이 아닌 사람은 벌칙 적용에서 공무원으로 의제하여 처벌하도록 함(안 제46조의3제1호 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9EA6A29DC645409C8ABCAC6EEB943B",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -196061,36 +195787,10 @@
       "processingResult": "",
       "summary": "국토교통부는 2025년 3월 「공공기여 가이드라인」을 마련하여 공공기여 총부담의 한도를 원칙적으로 토지가치 상승분의 100분의 70 이하로 정하였음. 특히 국민에게 직접적인 재산상 의무를 부과하는 경우 그 부담의 본질적인 사항은 법률에서 명확히 규정할 필요가 있으며, 사업의 공공성 및 지역 여건 등을 고려한 감면사유와 기준 역시 합리적이고 일관되게 마련할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_AB1C902526544DB7B1F2289F06FCFC",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -202275,30 +201975,10 @@
       "processingResult": "",
       "summary": "국가 균형발전과 국민의 복리 증진에 기여하기 위하여 종전의 전라남도와 광주광역시를 각각 폐지하고, 전남광주통합특별시를 설치하는 등의 내용으로 「전남광주통합특별시 설치를 위한 특별법」이 제정ㆍ시행(2026. 시행)됨에 따라, 지방자치단체 및 지방자치단체의 장의 범위에 각각 ‘통합특별시’ 및 ‘통합특별시장’을 명시하는 등 통합특별시의 출범에 따른 지방행정체제 개편 사항을 체계적으로 반영하려는 것임(안 제13조제2항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_FDEFCA856BAC4779B2EA18A738E3EB",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "정무위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -203023,36 +202703,10 @@
       "processingResult": "",
       "summary": "시장ㆍ군수등이 법원에 청산인의 선임을 청구할 수 있는 경우가 청산인이 될 자가 없는 경우로 한정되어 있어 청산을 지연시키는 청산인을 교체하기 어렵고, 해산 이후의 회계감사도 조합원의 요청이 있는 경우에만 실시되어 청산 단계의 자금 집행을 점검하기 어려운 실정임. 청산인으로 하여금 해산일부터 3개월 이내에 청산계획을 수립하여 총회의 의결을 거쳐 시장ㆍ군수등에게 보고하고, 해산일부터 2년 이내에 청산을 종결하되 불가피한 경우에는 승인을 받아 그 기간을 연장하도록 하며, 시장ㆍ군수등이 법원에 청산인의 선임을 청구하는 경우에는 변호사ㆍ공인회계사 등 전문청산인 중에서 선임을 청구하도록 하고, 청산을 지연시키는 등의 경우에는 법원에 청산인의 해임 및 전문청산인의 선임을 청구할 수 있도록 하는 한편, 청산 운영경비는 총회가 의결한 예산의 범위에서 지출하도록 하고, 청산인의 보수와 청산 운영경비는 해산일부터 1년을 초과하여 지급할 수 없도록 하되 청산 기간이 연장된 경우에는 1회에 한정하여 1년의 범위에서 승인을 받아 지급할 수 있도록 하며, 해산 의결 기한이 지난 후의 조합임원 보수 지급을 제한하고, 잔여재산의 조기 분배, 청산 단계의 정기 회계감사, 보수 및 청산 운영경비 지출 내역의 공개, 부당하게 지급된 금액의 반환 명령 및 위반 시 제재 근거를 마련함으로써 청산 절차의 신속성과 투명성을 높이고 조합원의 재산권을 보호하려는 것임(안 제86조의2제4항 후단, 같은 조 제5항부터 제8항까지, 제86조의3, 제86조의4, 제112조제1항, 제113조제4항, 제124조제1항제10호, 제137조제14호 및 제138조제1항제6호ㆍ제7호).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4468184E857A4324A6CBB341D75313",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -203217,30 +202871,10 @@
       "processingResult": "",
       "summary": "현행법은 사익편취행위에 대한 규제 조항을 두어 공시대상기업집단에 속하는 국내 회사로 하여금 동일인 및 그 친족인 특수관계인, 해당 동일인 등이 발행주식총수의 20% 이상을 소유한 국내 계열회사, 또는 해당 계열회사가 단독으로 발행주식총수의 50%를 초과하여 소유하는 자회사를 대상으로 정상적인 조건보다 유리한 거래를 제공하는 등의 방법으로 부당한 이익을 귀속시키는 행위(사익편취)를 금지하고 있음. 아울러 거짓 자료 제출 등으로 공시대상기업집단 지정에서 제외된 경우, 공정거래위원회가 공시대상기업집단으로 지정ㆍ통지하였어야 하는 날에 지정ㆍ통지된 것으로 의제하고, 그 이후 계열회사로 편입되어야 할 사유가 발생한 경우에는 해당 사유가 발생한 날이 속하는 달의 다음 달 1일에 편입ㆍ통지된 것으로 의제함으로써 미지정기간에도 사익편취 규제가 적용될 수 있도록 함(안 제47조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B18928A952DB45C38683B72FAF1D82",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "정무위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -205505,36 +205139,10 @@
       "processingResult": "",
       "summary": "현행법은 식품의약품안전처 및 지방자치단체에 마약류 감시원을 두어 마약류에 관한 감시 업무를 수행하도록 하고, 구체적인 직무 범위는 하위법령에 위임하고 있음. 마약류 감시원의 직무 범위를 법률로 상향하고, 그 직무에 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제44조의7제1항제6호의4에 따른 정보의 모니터링을 규정하며, 식품의약품안전처장이 이 법에서 금지하는 마약류의 사용, 제조 매매 또는 매매의 알선 등에 해당하는 내용의 정보의 삭제 등을 방송미디어통신위원회에 요청할 수 있도록 함으로써 마약류 감시원이 온라인 모니터링 업무를 수행할 수 있는 근거를 마련하려는 것임(안 제41조의3 및 제48조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5B460018C38E48E5985F3D2EE41388",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -205559,36 +205167,10 @@
       "processingResult": "",
       "summary": "현재는 의사가 일회성, 단기간 처방하는 환자의 투약내역까지 확인하게 하여 오남용이 우려되는 환자의 투약내역 확인을 집중적으로 하기 어렵게 하는 등 지적이 제기되고 있음. 마약류 오남용을 방지하기 위하여 식품의약품안전처장 등이 일정 기간 동안의 투약량이 기준치를 초과하는 등 오남용 우려가 큰 환자를 식별하는 정보를 의사에게 선제적으로 제공함으로써 해당 환자의 마약류 투약내역 확인을 강력히 권고할 수 있도록 하려는 것임(안 제11조의4제2항제4호 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8F1E145DCF3C46FB91F68D0AC78685",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -205669,36 +205251,10 @@
       "processingResult": "",
       "summary": "국가유산 발견신고자 등에 대한 보상금과 포상금 지급 범위를 ‘국가지정유산 또는 시ㆍ도지정유산으로 지정ㆍ등록하는 경우’까지로 확대하여 매장유산 발견신고를 활성화하고 국가유산 훼손을 예방하고자 함. 주요내용 국가유산 발견신고자 등에게 지급하는 보상금과 포상금의 지급범위를 ‘국가지정유산 또는 시ㆍ도지정유산으로 지정ㆍ등록하는 경우’까지로 확대(안 제21조제1항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BA29EECC49314C8DB6EDD642BA0540",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -205919,36 +205475,10 @@
       "processingResult": "",
       "summary": "재난이 급속히 확산되는 상황에서도 보호 조치에 사전 허가가 필요하여, 소유자 등이 처벌을 우려해 적시에 필요한 조치를 취하지 못할 경우 문화유산이 멸실되거나 훼손될 수 있음. 재난이 발생하거나 발생할 우려가 있는 경우로서 긴급히 조치하지 않으면 국가지정문화유산이 멸실되거나 훼손될 우려가 있을 때에는 그 소유자, 관리자 또는 관리단체가 허가 없이 최소한의 긴급조치를 하고 사후에 신고하여 승인을 받도록 하며, 승인을 받지 못한 자에게는 원상회복 등을 명할 수 있도록 함으로써 재난으로부터 문화유산을 제때 보호하려는 것임(안 제35조의2 신설, 제42조 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_62FB00713BDA46A69AE72E638BE54B",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -208213,36 +207743,10 @@
       "processingResult": "",
       "summary": "해당 특례 규정은 2006년 12월 31일까지로 이미 적용시한이 경과하여 더 이상 영세한 학교법인의 해산에 대하여 국가 및 지방자치단체의 지원이 이루어지지 못하고 있음. 이로 인해 정상적인 운영이 어려운 농촌지역의 소규모 사립학교의 통ㆍ폐합을 유도하고 의무교육의 내실화를 도모하려는 당초 취지가 제대로 달성되지 못하고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2T6T0B6A1A5Y1Z1Y1N8N2M7N7L7L6",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "교육위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "교육위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -208659,30 +208163,10 @@
       "processingResult": "",
       "summary": "늘어난 도보 시간이 배달 예정시간에 반영되지 않으면 이를 만회하기 위한 과속이나 신호위반을 유발할 우려가 있어 산업재해 위험이 커짐. 이동통신단말장치로 이륜자동차 배달을 중개하는 자는 공동주택 출입 제한 등으로 시간이 추가로 드는 경우 이를 배달 예정시간에 반영하도록 하고, 그로 인한 지연이나 배달 거절ㆍ중단을 이유로 업무 배정의 제한, 평가상 불이익, 계약 해지 등 불리한 처우를 하지 못하도록 함으로써 배달종사자의 산업재해를 예방하려는 것임(안 제78조제2항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_95D9CBB0FF9842E1A3465CF4833B93",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -211031,30 +210515,10 @@
       "processingResult": "",
       "summary": "「산업안전보건법」은 지도사에 관하여 일부만을 규정하고 있을 뿐, 지도사의 권리와 의무, 법인ㆍ사무소의 설치, 지도사 협회 등 제도운영 전반에 필요한 사항은 체계적으로 정립되어 있지 아니함. 지도사의 품위유지의무와 성실의무, 금지 행위, 손해배상책임 등 의무에 관하여 규정함(안 제14조부터 제19조까지).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6C387CEF02E844499C4B81771A59CE",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -215335,36 +214799,10 @@
       "processingResult": "",
       "summary": "상습적 남고소인ㆍ남고발인에 대하여 검사의 청구(사법경찰관이 소속 관서장의 승인을 받아 검사에게 신청하여 검사가 청구하는 경우 포함)로 법원이 1년 이상 3년 이하의 기간 동안 고소ㆍ고발 사전허가명령을 할 수 있도록 하되, 새로운 범죄 피해 시 7일 이내 허가 심사 및 친고죄 고소기간 불산입 특례와 청구ㆍ허가 기각 결정 등을 포함한 7일 이내 즉시항고 절차를 함께 마련하고, 허가 없이 제기된 고소ㆍ고발은 즉시 각하하도록 함(안 제2조ㆍ제3조). 특히 안 제3조제4항의 ‘즉시 각하’ 및 안 제4조제3항의 ‘법원의 비용 부담 재판’은 위 「형사소송법 일부개정법률안」의 입건 전 각하 및 고소인ㆍ고발인에 대한 비용 부담 재판 신설과 연동되므로, 두 법률안의 공포 후 시행일(6개월)이 어긋나지 않도록 함께 조정ㆍ관리되어야 할 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8B917AC5A9924C708CD24298F0F380",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -215585,36 +215023,10 @@
       "processingResult": "",
       "summary": "현행법은 생활물류서비스사업자에게 종사자의 안전 확보를 위한 노력 의무를 두고 있을 뿐, 출입 제한 등으로 배송 여건이 나빠진 경우 그 부담을 나누도록 하는 규정은 없음. 추가 보수에 드는 비용을 배송종사자에게 부담시키거나 추가 보수 지급을 이유로 기존 보수를 감액하지 못하도록 함(안 제36조제4항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_67024D2F449E458B92F1C2DA0A8A58",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "국토교통위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -217039,36 +216451,10 @@
       "processingResult": "",
       "summary": "아울러 소액사건 중 채권ㆍ채무 관계가 비교적 명확하고 합의 가능성이 있는 사건에 대하여 첫 변론기일 지정 전 사법보좌관ㆍ상임조정위원ㆍ법원사무관이 참여하는 조기 화해ㆍ합의 절차를 도입하되, 판사의 인가를 거쳐 재판상 화해와 동일한 효력을 부여하고 합의 불성립 시 지체 없이 변론기일을 지정하도록 하여 민사구제의 문턱을 실질적으로 낮추려는 것임(안 제7조의3). 참고 사항 이 법률안은 황운하의원이 대표발의한 「형사소송법 일부개정법률안」(제24073호)의 의결을 전제로 하는 것이므로 같은 법률안이 의결되지 아니하거나 수정의결(시행일의 변경을 포함한다)되는 경우에는 이에 맞추어 조정하여야 함.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_00B9EA0E4FDD4CE383BB3FD76AFB1C",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -217345,36 +216731,10 @@
       "processingResult": "",
       "summary": "이 과정에서 해당 공무원의 파면 사실이 스토킹 피해자 보호 업무를 담당하는 경찰관서의 장에게 통보되지 않아, 징계처분 이후 스토킹의 재발 및 피해자등에 대한 보복범죄의 발생 위험성을 판단하고 적절한 피해자 보호조치를 하는 데 한계가 있었음. 국가기관, 지방자치단체, 「초ㆍ중등교육법」에 따른 각급 학교 및 대통령령으로 정하는 공공단체의 징계처분권자가 소속 공무원ㆍ교직원 또는 임직원에 대하여 스토킹을 사유로 징계처분을 한 경우 그 처분 내용을 관할 경찰관서의 장에게 통보하도록 하고, 통보받은 정보를 스토킹의 재발 및 피해자등에 대한 보복범죄의 발생 위험성을 판단하는 데 활용하도록 함으로써 스토킹 피해자에 대한 지속적인 보호체계를 마련하려는 것임(안 제5조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_507CC5550C4546DA9DAACB8D7141A5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "성평등가족위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "성평등가족위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -217651,36 +217011,10 @@
       "processingResult": "",
       "summary": "헌법재판소는 2023년 3월 23일 영양사의 직무규정을 위반한 자를 처벌하는 부분에 대하여, 구성요건이 불명확하고 죄형법정주의의 명확성 원칙 및 과잉금지 원칙에 위배된다는 이유로 위헌 결정하였음(2019헌바141). 조리사와 영양사가 처벌을 받는 경우를 사용이 금지된 식재료등을 사용하여 급식 이용자의 생명ㆍ신체에 위해가 발생한 경우로 한정하여 규정하여 제재 체계를 명확화하려는 것임(안 제96조 및 제98조제5호 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D664F0E64E024881A542E1421CAC5D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -217957,36 +217291,10 @@
       "processingResult": "",
       "summary": "제안이유 현행법은 아동학대의 조기 발견과 피해아동 보호를 위하여 누구든지 아동학대범죄가 의심되는 경우 신고할 수 있도록 하고 신고의무자에게 즉시 신고 의무를 부과하는 한편, 신고인 신원 공개 금지(제10조제3항), 불이익조치 금지(제10조의2) 및 보호조치 준용(제10조의3) 등 신고자 보호 제도를 두고 있음. 아울러 현행법 제50조제3항(제52조제4항 준용)은 피해아동보호명령 및 임시보호명령의 취소ㆍ변경 신청권자에서 명령의 상대방을 누락하고 있으며, 임시조치ㆍ보호처분ㆍ피해아동보호명령ㆍ임시보호명령이 허위신고 또는 범죄사실 부존재에 근거한 것으로 확인된 경우 이를 신속히 기각ㆍ취소하고 항고 절차와 연계하는 규정이 미비함.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A5E2174061D445E6899EB487497D77",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -218151,36 +217459,10 @@
       "processingResult": "",
       "summary": "현행법은 주사용 항생물질 제제 또는 주사용 생물학적 제제를 제외한 동물용 의약품은 처방전 없이 판매할 수 있도록 규정하고 있음. 따라 메데토미딘과 같은 동물용 마취ㆍ진정제는 약국에서 수의사 처방전 없이 판매할 수 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F75641AAA91947F1BD970F0D3D592F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -218373,36 +217655,10 @@
       "processingResult": "",
       "summary": "방송통신발전기금은 방송사업자 등이 납부하는 법정 분담금을 주된 재원으로 하여 방송통신의 진흥을 지원할 목적으로 설치된 기금임. 같은 문제가 지적되었던 국제방송교류재단과 국악방송에 대한 지원은 2026년도 예산부터 방송통신발전기금에서 제외되어 문화체육관광부 일반회계로 이관되었음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BA638EA70CAF4532A10D07D3F95BF3",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -218791,36 +218047,10 @@
       "processingResult": "",
       "summary": "현행법은 예술인권리침해행위 및 예술 활동 관련 성희롱ㆍ성폭력행위가 신고된 경우 문화체육관광부장관이 예술인보호관으로 하여금 지체 없이 필요한 조사를 하도록 하고, 조사 결과 피해사실이 인정되는 경우 예술인권리보장위원회의 심의ㆍ의결을 거쳐 수사의뢰ㆍ행정처분ㆍ징계 등의 구제조치를 관계 기관에 요청하거나 시정방안을 정하여 따를 것을 권고하는 등 절차를 규정하고 있음. 피해 사실의 신고가 접수된 날부터 60일 이내에 조사를 완료하도록 하고, 정당한 사유가 있는 경우 그 기간을 연장할 수 있도록 하며, 구제조치 요청 시 신고인에게도 그 결과와 이유를 통지하여 이의신청을 할 수 있도록 하며, 시정권고를 이행하지 아니하는 자에 대하여 시정권고 사실 및 미이행 사유 통지 내용의 공표 등 조치를 할 수 있도록 함으로써 예술인 권리구제의 실효성을 제고하려는 것임(안 제29조제7항ㆍ제8항 신설, 제32조제3항 및 제4항, 제33조제4항ㆍ제5항ㆍ제7항 및 제35조제1항제3호 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2V6W0E9C1C6B1C8A2A2I2H0H6G2G5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -219937,36 +219167,10 @@
       "processingResult": "",
       "summary": "현행법은 의료기기 허가나 인증을 받은 사항 또는 신고한 사항이 변경된 경우에는 사전에 변경허가 또는 변경인증을 받거나 변경신고를 하도록 하고 있음. 의료기기 시장은 의료현장의 다양한 수요 및 최신의 기술 적용 등에 따라 허가 등을 받은 사항에 대한 변경이 수시로 발생하고 있어 한정된 인력으로 모든 변경 사항에 대한 검증을 실시하는 것은 현실적으로 어려운바, 의료기기의 안전성 또는 유효성에 영향을 주는 변경 사항에 대하여만 검증을 집중할 필요가 있다는 지적이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F69EE326FE0E4F679754D7E9013593",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -220075,36 +219279,10 @@
       "processingResult": "",
       "summary": "현행법은 의료인이 진료기록부 등을 거짓으로 작성하거나 고의로 사실과 다르게 추가기재ㆍ수정하는 행위를 금지하고, 이를 위반한 경우 3년 이하의 징역이나 3천만원 이하의 벌금에 처하도록 규정하고 있음. 행위는 범죄의 중대성이 크고 의료체계 전반에 대한 국민의 신뢰를 심각하게 훼손한다는 점에서 현행 법정형을 상향할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7F52E6C003DE45409AC734309D7C95",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -220269,36 +219447,10 @@
       "processingResult": "",
       "summary": "이스포츠 분야의 표준계약서 제도가 도입되었음에도 불구하고, 구단이 선수들의 권익을 침해하는 사례가 지속적으로 보고되고 있음. 더욱이 최근에는 구단주의 월권 행위로 인하여 감독 및 코치진의 권익이 침해될 가능성이 제기되고 있으나, 이들을 위한 적절한 보호 규정은 여전히 미비한 실정임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2F6N0N5M1K3K1J5K0R4S1Q1R3P8N1",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -220323,36 +219475,10 @@
       "processingResult": "",
       "summary": "현행법은 인공지능사업자에게 인공지능 투명성 확보 의무와 인공지능 안전성 확보 의무를 부과하고 있음. 인공지능사업자가 청소년에게 생성형 인공지능을 이용한 제품 또는 서비스를 제공하는 경우 청소년의 의사나 입력한 내용과 관계없이 공감하거나 동조하는 취지의 정보를 반복적으로 제공하여 정서적 의존을 유도하는 방식으로 이를 설계하는 것을 금지하고, 이를 위반한 경우 사실조사와 시정명령의 대상이 되도록 함으로써 청소년을 보호하려는 것임(안 제32조의2 신설 및 제40조제1항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_S2S6Q0R9Z2X2Y1W1X2V5W1R5Q8R7P9",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "과학기술정보방송통신위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "과학기술정보방송통신위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -220433,36 +219559,10 @@
       "processingResult": "",
       "summary": "현행법은 공직후보자로 하여금 인사청문회에서 양심에 따라 숨김과 보탬이 없이 사실 그대로 말할 것을 선서하도록 하고 있음. 공직후보자의 성실의무와 제출자료에 대한 사실확인서 제출 의무를 신설하고, 선서문에 거짓이 있으면 벌을 받는다는 내용을 추가하며, 선서한 공직후보자가 허위의 진술을 하거나 사실확인서를 거짓으로 작성하는 등의 경우 처벌하도록 하고, 공직후보자의 사퇴, 지명 철회 또는 임명 이후에도 고발할 수 있도록 함으로써 인사청문제도의 실효성을 높이려는 것임(안 제5조의2, 제20조 및 제21조 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5CD057A0950648A1857F3D60B837B7",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "국회운영위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "국회운영위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -223875,36 +222975,10 @@
       "processingResult": "",
       "summary": "재난이 급속히 확산되는 상황에서도 보호 조치에 사전 허가가 필요하여, 소유자 등이 처벌을 우려해 적시에 필요한 조치를 취하지 못할 경우 천연기념물 또는 명승이 멸실되거나 훼손될 수 있음. 재난이 발생하거나 발생할 우려가 있는 경우로서 긴급히 조치하지 않으면 천연기념물 또는 명승이 멸실되거나 훼손될 우려가 있을 때에는 그 소유자등이 허가 없이 최소한의 긴급조치를 하고 사후에 신고하여 승인을 받도록 하며, 승인을 받지 못한 자에게는 원상회복 등을 명할 수 있도록 함으로써 재난으로부터 천연기념물 또는 명승을 제때 보호하려는 것임(안 제17조의2 신설, 제22조 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_03843A88623B4539B313694288F41A",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -224825,36 +223899,10 @@
       "processingResult": "",
       "summary": "현행법은 장애인을 위하여 증여 또는 급여된 금품을 그 목적 외의 용도로 사용하는 행위를 금지하고, 이를 위반한 자에 대하여 3년 이하의 징역 또는 3천만원 이하의 벌금에 처하도록 규정하고 있음. 장애인을 위하여 증여 또는 급여된 금품을 그 목적 외의 용도로 사용한 자에 대한 법정형을 5년 이하의 징역 또는 5천만원 이하의 벌금으로 상향함으로써 장애인의 재산적 권익을 보호하고 관련 범죄에 대한 처벌의 실효성을 높이려는 것임(안 제86조제3항제3호 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_99FBDC85F91C4C17A74EA526BFBB87",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -224935,36 +223983,10 @@
       "processingResult": "",
       "summary": "현행법은 저작권신탁관리업의 투명성과 책임성을 강화하기 위하여 허가 취소 및 재허가 제도를 두고 있으며, 허가의 유효기간이 만료되는 경우 법령 위반 여부, 시정명령 이행 여부 등을 심사하여 재허가 여부를 결정하도록 규정하고 있음. 이로 인해 저작권료의 징수ㆍ분배가 지연되고 저작권자의 권리행사에 공백이 발생하는 등 저작권자의 재산권이 침해될 우려가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_192740C437F64D918164309AB7281F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -226585,36 +225607,10 @@
       "processingResult": "",
       "summary": "현행 「형사소송법」은 보석의 조건으로 피해자 등에 대한 위해행위와 주거·직장 등 주변에 대한 접근을 금지할 수 있도록 하고 있음. 피해자에 대한 접근금지를 보석조건으로 정하더라도 피고인이 이를 위반하는지 실시간으로 확인하기 어려운 문제가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_997DE4ED7D0F4F0C9C32A300D4C1A2",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -226779,36 +225775,10 @@
       "processingResult": "",
       "summary": "최근 생성형 인공지능 기술이 탑재된 스마트 안경, 초소형 무선 이어폰 등 일상용품 형태의 무선설비를 악용하여 대학수학능력시험 등 국가시험에서 부정행위를 하는 사례가 발생하고 있으나, 시험장에서 전파차단장치를 사용할 법적 근거가 없고 전파감시 기관과 시험 시행기관 간의 협력 체계도 미비하여 이에 효과적으로 대응하기 어려운 실정임. 대학수학능력시험, 국가시험 등의 시험에서 전파차단장치를 사용할 수 있도록 하고, 과학기술정보통신부장관이 시험시행기관의 요청에 따라 무선설비의 탐지 등을 지원할 수 있도록 하며, 부정행위 목적으로 기자재를 개조ㆍ변조하여 판매ㆍ대여하는 행위를 금지하고 처벌함으로써 시험의 공정성을 확보하려는 것임(안 제29조제11항ㆍ제12항 및 제13항, 제58조의10제2항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_44C2F59AC39D4C5BA3B84DA0672D94",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "과학기술정보방송통신위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "과학기술정보방송통신위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -245341,36 +244311,10 @@
       "processingResult": "",
       "summary": "특히 광역자치단체는 도로ㆍ철도ㆍ산업단지 등 기업 활동에 필요한 기반시설을 확충하고 지역 전략산업을 육성하는 등 지역과 국가의 성장 기반을 마련하는 데 중요한 역할을 하고 있음. 지역에서 창출된 경제적 성과의 일부가 광역자치단체의 세입으로 돌아가고, 이를 다시 지역경제와 기업 인프라에 투자할 수 있는 재정 구조를 마련할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1447F6C9E10C473794B28997F53862",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -245395,36 +244339,10 @@
       "processingResult": "",
       "summary": "원자력발전소 소재지, 방사선비상계획구역 및 방사성폐기물 처분시설 주변지역은 주변에 미치는 피해가 상당하여 주민의 불안감 해소 및 수용성 확보를 위해 관련 법률에 따라 지원하도록 하고 있음. 방사성폐기물을 전용처리시설에 인도하지 않고 원자력발전소뿐만 아니라 한국원자력연구원 등을 비롯한 원자력이용시설 내에 저장하는 경우에도 방사성폐기물 발생 원인자에게 지역자원시설세를 부과하도록 함으로써, 지방정부가 재난예방 등 안전관리사업과 환경보호ㆍ환경개선 사업 등에 필요한 재원을 확보할 수 있도록 하려는 것임.(안 제142조제2항제2호마목 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EC4A705018354129B420B3732D1CCB",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "행정안전위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -247409,36 +246327,10 @@
       "processingResult": "",
       "summary": "청년이 인공지능기술의 발전에 따른 사회ㆍ경제적 변화에 능동적으로 대응할 수 있도록 인공지능기술에 대한 이해와 활용 능력 및 디지털 역량을 강화하기 위한 국가 차원의 지원이 필요하다는 지적이 있음. 국가와 지방자치단체가 청년의 인공지능기술 이해 및 활용을 위한 교육, 디지털 역량 강화와 인공지능기술에 대한 접근ㆍ활용 지원 등에 필요한 대책을 마련하도록 하여 청년의 인공지능 역량을 강화하려는 것임(안 제19조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_H2G6H0O9P2O2O1M3N4L1H1I7G2H6F4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "정무위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "정무위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -247827,36 +246719,10 @@
       "processingResult": "",
       "summary": "현행법은 간행물을 판매하는 자가 정가대로 판매하도록 하되, 공공도서관에 판매하는 경우에는 정가의 10퍼센트 이내의 가격할인만 제공할 수 있도록 하는 등 도서정가제를 규정하고 있음. 국립 도서관, 공립 도서관과 학교도서관이 서지정보 구축 용역을 간행물 구매와 분리하여 발주하도록 하고, 문화체육관광부장관이 그 용역의 대가 산정 기준을 고시하도록 하며, 지방자치단체의 장 및 교육감이 매년 서지정보 구축 용역의 대가 지급 현황을 문화체육관광부장관에게 보고하도록 함으로써 도서정가제의 취지가 훼손되지 않도록 하려는 것임(안 제22조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_72534654026D4407BFF849BF2F6172",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "문화체육관광위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -247909,36 +246775,10 @@
       "processingResult": "",
       "summary": "말기콩팥병 환자의 치료 방법 선택, 투석ㆍ콩팥이식 및 보존적 관리 등을 지원하고, 치료에 드는 비용 및 통원에 필요한 비용을 지원할 수 있도록 함(안 제10조부터 제12조까지). 투석 치료의 질 향상 및 환자안전 확보를 위하여 인공신장실 인증제도를 마련함(안 제13조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4C57CB7EEAD543B692462BF3A059A5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "보건복지위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -248131,36 +246971,10 @@
       "processingResult": "",
       "summary": "특별감찰관 제도는 대통령의 친인척 등 대통령과 특수한 관계에 있는 사람의 비위행위를 상시 감찰하여 권력형 비리를 사전에 예방하려는 취지로 도입되었으나, 현행법상 감찰대상자를 대통령의 배우자 및 4촌 이내 친족과 대통령비서실의 수석비서관 이상의 공무원으로 한정하고 있어, 제도의 취지를 충분히 달성하지 못하고 있다는 지적이 계속되고 있음. 현행법으로는 감찰 대상자가 퇴임할 경우 재직 중의 부당한 영향력 행사나 비위 의혹에 대한 감찰이 불가능하여, 고위 참모가 사임을 통해 감찰을 회피하는 수단으로 악용될 우려가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E5FCA871C65D44B7AFFBED77C0EE78",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -250789,36 +249603,10 @@
       "processingResult": "",
       "summary": "현행법은 현법재판소가 결정으로 다른 국가기관 또는 공공단체의 기관에 심판에 필요한 사실을 조회하거나 기록의 송부 또는 자료의 제출을 요구할 수 있도록 하면서도, 재판ㆍ소추 또는 범죄수사가 진행 중인 사건의 기록에 대해서는 송부를 요구할 수 없도록 규정하고 있음. 아울러 이 법을 공포한 날부터 시행하고, 자료제출 요구 등에 관한 개정규정을 시행 당시 헌법재판소에 계속 중인 사건과 시행 전에 발생한 사항에 대해서도 적용함으로써 법재판의 충실성과 신속성을 높이려는 것임(안 제32조, 제80조 신설 및 부칙).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_40F9C9E70B994795AE9741DD1A8BD8",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -250927,36 +249715,10 @@
       "processingResult": "",
       "summary": "무고죄가 사적 보복, 부정한 영리 추구, 선거 및 공직 임용 과정에서의 부당한 방해 수단으로 악용되는 것을 방지하고 피해자를 실질적으로 보호하기 위하여 책임과 결과에 상응하는 형사책임의 규범력을 강화할 필요가 있음. 부정한 재산상 이익을 얻을 목적이나 선거ㆍ당내경선ㆍ공공부문 공직 임용에 영향을 미칠 목적으로 무고한 경우에는 벌금형을 배제하고 1년 이상 10년 이하의 징역에 처하도록 하며, 무고로 인하여 피해자가 구속되거나 신체의 상해를 입거나 파산선고를 받는 등 중대한 결과가 발생한 경우에는 결과적 가중범의 책임에 상응하여 1년 이상 15년 이하의 징역으로 가중처벌하려는 것임(안 제156조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_961648DA061142B3B8485BA58C60A4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251037,36 +249799,10 @@
       "processingResult": "",
       "summary": "2023년 11월 수사준칙 개정으로 고소ㆍ고발 전건 수리 원칙이 도입되고 반려 제도가 폐지된 이후, 범죄 성립 가능성이 희박한 사건도 일률적으로 입건되어 고소ㆍ고발된 사람이 혐의 판단 전부터 피의자 신분으로 출석ㆍ조사를 받고 사회적 불이익을 입는 문제가 발생하고 있음. 한편 2026년 10월 시행된 개정 형사소송법은 경찰의 보완수사 이행 기간을 원칙적으로 1개월 이내로 정하면서 검사의 보완수사요구 행사 기한은 규정하지 않아 사건 처리가 지연될 우려가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A18A213E8EC146129D3CB4E5036EED",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251091,36 +249827,10 @@
       "processingResult": "",
       "summary": "현행 「형사소송법」은 보석 조건 중 위치추적 전자장치 부착의 요건을 ‘피고인의 출석 보증’으로 명시하고 있어 현행법상 보석조건으로 ‘피해자 보호’를 위한 위치추적 전자장치 부착이 가능한지에 대해서는 해석의 여지가 있음. 형사소송법상 보석의 조건에 ‘증거 인멸 및 재벙 방지와 피해자 등의 보호’를 추가하여 피해자 보호를 위한 위치추적 전자장치 부착을 법상 명확히 하고 피해자 보호를 강화하려는 것임(안 제98조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9F4BA93B7DE24D1AA632EF88C43ABA",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "소관기관",
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "소관기관",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "법제사법위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251649,18 +250359,10 @@
       "processingResult": "",
       "summary": "제안이유 현행법은 가정폭력범죄의 형사처벌 절차에 관한 특례와 보호처분, 피해자보호명령 등을 규정하고 있으나, 가정의 평화와 안정 회복 및 행위자의 성행 교정을 중심으로 한 목적과 사건처리 구조를 유지하고 있음. 피해자의 보호는 혼인 여부나 관계의 형식보다 실제 위험과 보호 필요성을 중심으로 이루어질 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_81421ABBF2AB476880E4B40442B959",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224093"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251685,18 +250387,10 @@
       "processingResult": "",
       "summary": "따라 사람ㆍ동물ㆍ환경의 건강을 함께 고려하는 원헬스(One Health) 관점에서 가축전염병을 관리하고, 새로운 질병 위험에 대비할 필요가 있음. 가축방역 관련 정보의 연계ㆍ분석과 인공지능 등 첨단기술의 활용 근거를 마련하고, 신종가축전염병의 대비ㆍ대응 및 인수공통전염병에 노출된 축산관계자 등의 예방ㆍ조사ㆍ관리에 필요한 비용을 지원할 수 있도록 하여 가축방역체계를 강화하려는 것임(안 제2조, 제3조, 제3조의3, 제3조의5, 제12조, 제50조 및 제52조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_AA1E3F5566014052BF38D7229AFAEF",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224078"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251721,18 +250415,10 @@
       "processingResult": "",
       "summary": "현행법은 당내경선 및 선거에 관한 여론조사의 공정성과 개인정보 보호를 위하여 이동통신사업자가 이용자의 휴대전화 가상번호를 생성하여 정당 또는 여론조사기관ㆍ단체에 제공할 수 있도록 규정하고 있음. 이동통신사업자가 휴대전화 가상번호를 생성하여 제공하려는 경우 중앙선거관리위원회규칙으로 정하는 바에 따라 이동통신사업자 간 중복 가입자 여부를 확인하도록 의무화하고, 확인 결과 동일인이 둘 이상의 이동통신사업자에 가입하여 복수의 이동전화번호를 보유한 경우에는 하나의 이동전화번호만 휴대전화 가상번호로 생성ㆍ제공되도록 필요한 조치를 취하게 함으로써 당내경선 및 선거여론조사의 공정성과 신뢰성을 제고하려는 것임(안 제57조의8제6항 및 제7항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_31E521AB80344B9AB832F7E31ABC14",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224077"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251757,18 +250443,10 @@
       "processingResult": "",
       "summary": "징계처분결과가 민감한 개인정보라는 이유로 실무상 처리결과 통보가 누락되거나 소극적으로 이루어지는 경우가 있어 규정의 실효성이 떨어지고 있고, 징계사유를 통보한 수사기관 등이 징계 이후 교육공무원의 징계 경과와 피해자에 대한 가해 위험성을 파악하여 피해자 보호 등 필요한 조치를 적시에 하기 어렵다는 지적이 있음. 징계사유의 통보, 징계의결의 요구 및 처리결과의 통보에 관한 규정을 대통령령에서 법률로 상향하여 관계 기관 간 통보 의무를 명확히 함으로써 정보의 공유 누락을 방지하며 피해자 보호의 실효성을 높이려는 것임(안 제52조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E1BE96A18FEA465EBD259BF5848829",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224107"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251793,18 +250471,10 @@
       "processingResult": "",
       "summary": "최근 감사원 감사를 통해 정치인이 자녀의 대학 교원 채용 과정에서 「청탁금지법」을 위반한 사실이 드러남. 특히 지원자가 부정청탁에 직접 관여하지 아니하였다는 이유로 부정청탁을 통해 얻은 이익을 그대로 유지하도록 하는 것은 다른 지원자의 공정한 경쟁 기회를 침해하고 대학 교원 채용에 대한 사회적 신뢰를 저해할 우려가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F1AA389A88984A3E92AF4C077CE4C8",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224082"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251829,18 +250499,10 @@
       "processingResult": "",
       "summary": "스포츠윤리센터의 징계요구를 체육회 등이 이행하지 않는 사례가 발생하고 있으며, 이 경우 징계요구가 있다는 사실과 그 내용은 징계정보시스템에 남지 않아 다른 체육회 등이 해당 대상자를 채용할 때 이를 확인하여 참고할 수 없는 문제가 있음. 문화체육관광부장관 또는 스포츠윤리센터가 체육회 등에 소속된 선수 등에 대하여 한 징계요구 및 재징계요구 내용을 징계정보시스템에서 관리하는 징계에 관한 정보에 포함하고, 채용 계약 시 징계요구 및 재징계요구 내용을 확인하여 참고할 수 있도록 함으로써 징계에 관한 정보의 관리를 강화하고 체육계의 공정성을 제고하려는 것임(안 제18조의13제1항 및 제4항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D89D2845DDD04E9FA79C171D00A6B3",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224079"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251865,18 +250527,10 @@
       "processingResult": "",
       "summary": "소음대책지역의 지정 또는 변경 지정 과정에서 소음대책지역의 포함 여부 및 구역 경계 등에 관한 민원이 발생하고 있음에도 불구하고, 현행법에는 해당 지정 또는 변경 지정에 대한 별도의 이의신청 절차가 마련되어 있지 않아 주민의 권리구제에 한계가 있다는 지적이 있음. 소음대책지역의 지정 또는 변경 지정에 이의가 있는 자가 국방부장관에게 이의를 신청할 수 있도록 하고, 국방부장관이 중앙소음대책심의위원회의 심의를 거쳐 이의신청에 대한 결정을 하도록 하는 등 이의신청 및 처리절차를 마련함으로써 주민의 권리구제를 강화하려는 것임(안 제5조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D801C2528B0C49F78BDB9D40DEF67E",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224087"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251901,18 +250555,10 @@
       "processingResult": "",
       "summary": "군인은 군사기밀을 비롯한 직무상 비밀을 엄격히 보호할 의무가 있으며, 군사기밀이 누설되는 경우 작전계획이나 군사력 현황 등 핵심 군사정보가 외부에 노출되어 국가안전보장과 군사작전 수행에 중대한 위협을 초래할 수 있음. 군사기밀 누설죄의 징역형 및 금고형에 2년의 하한을 두고, 업무상 과실 또는 중대한 과실에 의한 누설죄의 벌금형을 700만원 이하에서 3천만원 이하로 상향함으로써 군사기밀 누설행위에 대한 처벌을 강화하고 군사기밀 보호에 대한 경각심을 높이려는 것임(안 제80조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3E3D1AE5BEED49CE920F62723AA60E",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224097"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251937,18 +250583,10 @@
       "processingResult": "",
       "summary": "사외이사의 장기 재직 및 연임은 경영진에 대한 견제ㆍ감독 기능과 직무상 독립성을 약화시킬 우려가 있다는 지적이 있음. 금융회사 사외이사의 임기를 3년으로 규정함으로써 사외이사의 독립성을 강화하고 금융회사 지배구조의 투명성과 건전성을 제고하려는 것임(안 제6조제1항제7호).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_814183E265C142218209A3891819BA",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224084"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -251973,18 +250611,10 @@
       "processingResult": "",
       "summary": "현행법은 국가와 지방자치단체가 농어업인등의 복지증진과 실질적인 생활안정에 기여할 수 있는 시책을 마련하도록 규정하고 있음. 지방자치단체가 마을공동급식 지원사업을 실시할 수 있도록 하고, 국가가 그 사업의 실시에 필요한 비용의 일부를 보조할 수 있도록 함으로써 지역 간 지원 격차를 완화하려는 것임(안 제19조의6 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7FA24070F5CA4E65A41BCFBBED8A33",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224094"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252009,18 +250639,10 @@
       "processingResult": "",
       "summary": "현행법에 따르면 농업용 트랙터, 콤바인 등의 안전관리대상 농업기계의 소유자나 사용자는 해당 농업기계에 설치된 안전장치의 구조를 임의로 개조하거나 변경할 수 없도록 하고 있음. 농업 현장의 다양한 작업 수요와 첨단 기술의 도입 등에 따라 농업기계의 구조나 안전장치를 개조ㆍ변경할 필요가 있음에도 불구하고, 현행 규정은 안전성을 확보할 수 있는 경우까지 개조ㆍ변경을 제한하고 있어, 농업기계의 활용성과 농작업의 효율성 및 편의성을 높이는 데 한계가 있다는 지적이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_70F779C5E2CF4A9E831DE7DE95CE1F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224092"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252073,18 +250695,10 @@
       "processingResult": "",
       "summary": "제안이유 현행법은 지방 대도시의 도심에 산업ㆍ주거ㆍ문화 등이 융합된 혁신공간인 도심융합특구를 조성하여 지방 도시의 경쟁력을 강화하고 국가균형발전을 도모하기 위하여 제정되었음. 국가가 특구개발사업 및 특구연계사업에 필요한 기반시설 설치비용의 100분의 50 이상을 지원하도록 함(안 제34조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F3A2CC5756BB4EB088DCB85E6A0DF1",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224090"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252109,18 +250723,10 @@
       "processingResult": "",
       "summary": "디지털 헬스케어 활성화를 위한 기반 조성에 관한 사항을 정함과 동시에 개인보건의료정보 가명처리의 범위에 관한 기준 등 보건의료 정보주체의 권익 보호를 위하여 필요한 조치를 함께 마련함으로써 디지털 헬스 기술 발전과 보건의료정보 활용의 안전성을 조화롭게 추구하려는 것임. 보건복지부장관이 공익적 목적으로 보건의료정보를 활용한 사업을 수행할 수 있도록 근거를 마련함(안 제9조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C2C6A0Z9A0H7I1H0H4F6E0E4M2N3L4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224109"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252145,18 +250751,10 @@
       "processingResult": "",
       "summary": "하천의 유량 감소가 수질오염물질 농도를 증가시키는 등 하천의 유량이 수질에 직접적인 영향을 미침에도, 유량과 수질을 연계하여 관측하는 체계가 없어 선제적 대응이 어렵다는 지적이 있음. 측정망이 수문조사시설과 같은 구역에 설치되어 있는 경우에는 상호 연계하여 운영되도록 하고, 측정망의 설치 위치를 결정하는 경우 수문조사시설과의 연계 가능성을 고려하도록 함으로써 수질관리를 강화하려는 것임(안 제9조제4항, 제9조의2제6항 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B6BE1E56EA2249A09A52460AD22EBC",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224105"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252181,18 +250779,10 @@
       "processingResult": "",
       "summary": "임대사업자에게 관리비 등의 산정ㆍ징수 및 사용명세에 관한 장부의 작성ㆍ보관 의무를 부과하거나 임차인 등이 관련 자료의 열람 또는 사본 교부를 요청할 수 있는 명시적인 근거가 없어 관리비 부과의 적정성과 사용의 투명성을 확보하는 데 한계가 있음. 국토교통부장관 또는 지방자치단체의 장이 임대사업자 등의 법령 위반행위에 대하여 시정을 명할 수 있는 일반적인 근거가 마련되어 있지 않아 위법행위의 해소 및 임차인의 권익 보호에 어려움이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1F149818B1574CB087674DEBBBC890",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224098"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252217,18 +250807,10 @@
       "processingResult": "",
       "summary": "대학 교원의 채용 과정에서 지원자 본인 또는 제3자의 부정청탁으로 부당한 이익을 얻어 임용된 사람에 대한 임용취소 근거를 마련하는 「교육공무원법」 개정에 맞추어 관련 규정을 정비하고, 관할청이 임용권자에게 해당 교원의 임용취소를 요구할 수 있도록 함으로써 사립대학 교원 채용의 공정성과 신뢰성을 확보하려는 것임(안 제53조의5). 참고사항 이 법률안은 고민정의원이 대표발의한 「교육공무원법 일부개정법률안」(의안번호 제24082호)의 의결을 전제로 하는 것이므로, 같은 법률안이 의결되지 아니하거나 수정의결되는 경우에는 이에 맞추어 조정되어야 할 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6633FDC752C7473DB3D057883F353D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224083"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252253,18 +250835,10 @@
       "processingResult": "",
       "summary": "해당 정보의 영문 제공에 관한 의무가 명시되어 있지 않아 외국인 투자자 비중이 높은 상장회사에서도 외국인 투자자가 주주총회 안건을 충분히 검토하고 실질적으로 의결권을 행사하는 데 어려움이 있음. 이를 통해 외국인 투자자의 정보 접근성을 높이고 실질적인 주주권 행사를 보장하는 한편, 국내 자본시장의 투명성과 국제적 신뢰도를 제고하려는 것임(안 제542조의4제4항 및 제5항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7B1AA3A4B34545359E0606CCC1D6A4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224088"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252289,18 +250863,10 @@
       "processingResult": "",
       "summary": "현행법은 산림청장이 국가정원의 운영 및 지방자치단체와 공동체의 지방정원ㆍ공동체정원 조성에 필요한 예산을 지원할 수 있도록 규정하고 있음. 현행법에는 지방정원의 운영에 필요한 예산을 지원할 수 있는 근거가 마련되어 있지 아니하고, 일정 규모 이상의 지방정원 조성사업에 대한 우선적인 지원 근거도 미흡하다는 의견이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_727CC45A63CD426D9682428D6CCE93",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224103"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252325,18 +250891,10 @@
       "processingResult": "",
       "summary": "최근 기후변화로 인한 집중호우, 가뭄 등 물 관련 재해가 빈번해짐에 따라 수자원에 관한 정보를 통합적으로 수집ㆍ관리하고 실시간으로 공유할 필요성이 커지고 있음. 기후에너지환경부장관으로 하여금 수자원 관련 정보체계의 효율적인 연계 및 활용을 위하여 통합 수자원 정보체계를 구축ㆍ운영하도록 함으로써 수자원 정보 관리를 효율화ㆍ체계화하려는 것임(안 제25조의2 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0A3E871C414A4A208A607B45410715",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224106"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252361,18 +250919,10 @@
       "processingResult": "",
       "summary": "잠정조치의 최초 결정기간이 만료될 때까지 수사 또는 공판이 계속되는 경우에는 피해자 보호의 필요성이 지속되더라도 사법경찰관의 신청에 따른 검사의 청구 또는 검사의 직권 청구를 거쳐야 하므로, 그 과정에서 형사사법기관의 업무 부담이 발생하고 피해자 보호에 공백이 발생할 우려가 있음. 잠정조치의 최초 결정기간을 6개월로 확대하여 잠정조치의 연장 또는 재청구에 따른 형사사법기관의 업무 부담을 줄이는 한편, 피해자에 대한 보호를 강화하려는 것임(안 제9조제7항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_023819634A6F437AB36AA796BAD04A",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224102"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252395,18 +250945,18 @@
       "committeePresentDate": "",
       "change": "이번 달 신규 확인",
       "processingResult": "",
-      "summary": "2024년 2월 「식품ㆍ의약품 등의 안전 및 제품화 지원에 관한 규제과학혁신법」이 시행되면서 규제과학혁신 기본계획의 수립, 연구개발사업, 규제정합성 검토, 제품화 지원, 전문인력 양성 등 정책 추진을 위한 제도적 기반이 마련되었음. 이러한 정책을 전문적으로 지원하는 기관은 「민법」에 따른 재단법인 형태로 운영되고 있어 법적 근거가 미비하고, 이 때문에 안정적인 재정 지원과 체계적인 관리ㆍ감독에 한계가 있음.",
+      "summary": "2024년 2월 「식품ㆍ의약품 등의 안전 및 제품화 지원에 관한 규제과학혁신법」이 시행되면서 규제과학혁신 기본계획의 수립, 연구개발사업, 규제정합성 검토, 제품화 지원, 전문인력 양성 등 정책 추진을 위한 제도적 기반이 마련되었음. 정책을 전문적으로 지원하는 기관은 「민법」에 따른 재단법인 형태로 운영되고 있어 법적 근거가 미비하고, 이 때문에 안정적인 재정 지원과 체계적인 관리ㆍ감독에 한계가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5E2A0618496C4ADC84823FC506528B",
       "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
+      "dailyChangedDate": "2026-12-20",
       "dailyChangeFields": [
-        "신규 확인"
+        "주요내용"
       ],
       "dailyChangeDetails": [
         {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224085"
+          "label": "주요내용",
+          "before": "2024년 2월 「식품ㆍ의약품 등의 안전 및 제품화 지원에 관한 규제과학혁신법」이 시행되면서 규제과학혁신 기본계획의 수립, 연구개발사업, 규제정합성 검토, 제품화 지원, 전문인력 양성 등 정책 추진을 위한 제도적 기반이 마련되었음. 이러한 정책을 전문적으로 지원하는 기관은 「민법」에 따른 재단법인 형태로 운영되고 있어 법적 근거가 미비하고, 이 때문에 안정적인 재정 지원과 체계적인 관리ㆍ감독에 한계가 있음.",
+          "after": "2024년 2월 「식품ㆍ의약품 등의 안전 및 제품화 지원에 관한 규제과학혁신법」이 시행되면서 규제과학혁신 기본계획의 수립, 연구개발사업, 규제정합성 검토, 제품화 지원, 전문인력 양성 등 정책 추진을 위한 제도적 기반이 마련되었음. 정책을 전문적으로 지원하는 기관은 「민법」에 따른 재단법인 형태로 운영되고 있어 법적 근거가 미비하고, 이 때문에 안정적인 재정 지원과 체계적인 관리ㆍ감독에 한계가 있음."
         }
       ]
     },
@@ -252433,18 +250983,10 @@
       "processingResult": "",
       "summary": "조합이 사업을 수행하기 위해 필요한 경우 다른 법인에 출자할 수 있는 근거를 마련함. 중앙회가 조합 지원 등 사업을 수행하기 위하여 필요한 경우 자금을 조성ㆍ운용할 수 있도록 명시함(안 제78조제3항 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_59E8CB8CCB574A998192711C08DABA",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224086"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252469,18 +251011,10 @@
       "processingResult": "",
       "summary": "현행법은 국가와 지방자치단체가 아동학대의 예방과 방지를 위한 정책을 수립ㆍ시행하도록 하고 있으나, 아동학대전담공무원 등의 업무는 아동학대 신고접수, 조사 및 아동학대가 발생한 것으로 판단한 이후 피해아동을 보호하고 지원하는 데에 중점을 두고 있어 조사가 완료되기 전이거나 아동학대가 발생한 것으로 판단되지는 않았지만 위험요인이 감지된 가정에 대한 예방적 지원은 부족하다는 지적이 있음. 보건복지부는 2024년부터 일부 지방자치단체를 대상으로 ‘아동학대 예방ㆍ조기지원 시범사업’을 시행하고 있으나, 명시적인 법적 근거가 마련되어 있지 않고 국가 차원의 지원에 한계가 있는 상황임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_620180EA82524CBAAD45BFFBBE9995",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224108"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252561,18 +251095,10 @@
       "processingResult": "",
       "summary": "영문공시 의무가 확대될 경우 전문 번역인력 확보, 번역비용 및 공시자료 검수 등에 따른 기업의 부담이 증가할 수 있으므로 기업의 규모 및 영문공시 역량 등을 고려한 제도적 지원이 필요함. 이를 통해 영문공시 확대에 따른 기업의 부담을 완화하고, 외국인 투자자의 정보 접의근성을 높여 실질적인 주주권 행사를 보장하는 한편, 국내 자본시장의 투명성과 국제적 경쟁력을 제고하려는 것임(안 제391조제2항제2호의2ㆍ제2호의3 및 같은 조 제3항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3D08274690704B97B7D817FAE08287",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224099"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252597,18 +251123,10 @@
       "processingResult": "",
       "summary": "3.)에서 한국저작권위원회와 한국저작권보호원의 통합을 발표함. 위원회와 보호원을 통합하여 단일 기관인 한국저작권원을 설립함으로써 저작권에 관한 업무를 일원적으로 수행할 수 있는 체계를 마련하려는 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5D298863C7154C90AA6D86E2348BEE",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224110"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252633,18 +251151,10 @@
       "processingResult": "",
       "summary": "현행법은 피부착자가 피해자 등 특정인에게 접근금지 준수사항을 위반하였거나 현저히 위반할 우려가 있어 이들의 보호를 위하여 필요한 경우 그 사실을 통지할 수 있도록 규정하고 있음. 접근금지 준수사항이 부과된 피부착자가 전자장치의 효용을 해하거나 정당한 사유 없이 통신을 두절시킨 피해자 등 특정인에게 그 사실과 피부착자의 최종 위치정보를 통지하도록 의무화함으로써 피해자의 신속한 대피와 신변보호 연계를 통하여 2차 범죄피해를 사전에 방지하려는 것임(안 제15조의2제2항 및 제3항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_74D4A0BFA88E478185BDE7E449197F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224100"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252669,18 +251179,10 @@
       "processingResult": "",
       "summary": "현행법은 간이과세자인 여객자동차운송사업자가 운송사업용으로 구입하는 자동차에 대하여 부담한 부가가치세액을 환급하는 특례를 두고 있으며 그 적용기한을 2027년 12월 31일까지로 규정하고 있음. 운송사업용 자동차에 대한 부가가치세 환급 특례의 적용기한을 2030년 12월 31일까지 3년 연장함으로써, 운송사업자의 경영 부담을 완화하고 안정적인 여객운송서비스의 제공을 지원하려는 것임(안 제105조의3제1항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BF3092B85AB446278BA96F3F6FC3FA",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224096"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252705,18 +251207,10 @@
       "processingResult": "",
       "summary": "현행법은 국가 및 지방자치단체가 청년에게 직장체험 기회를 제공하도록 노력하고, 직장체험 기회 제공 사업에 참여하는 기업등이나 경제단체 또는 대학등에 소요 비용의 전부 또는 일부를 지원할 수 있도록 하고 있음. 직장체험에 참여한 청년이 취업을 준비할 때에는 사업의 수료 여부뿐만 아니라 어느 기관에서 얼마 동안 어떤 업무를 수행하였는지를 증명할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CFB2167B79844897B4CBF211E3A1A1",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224081"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252741,18 +251235,10 @@
       "processingResult": "",
       "summary": "코로나바이러스감염증-19 예방접종 피해보상은 심혈관·신경계·피부·알레르기 등 다양한 질환을 대상으로 하므로 분야별 전문성과 개별 사례에 대한 충분한 검토가 필요함. 보상위원회 및 재심위원회의 위원 정원을 2배로 확대하고, 분과별 전문위원회를 설치할 수 있도록 하며, 분과별 전문위원회에서 심의·의결한 사항으로서 해당 회의에 출석한 위원 전원의 찬성으로 의결한 사항은 보상위원회에서 심의·의결한 사항으로 보도록 하여 신속하고 효율적으로 피해보상에 대한 심의를 할 수 있게 하려는 것임(안 제7조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_643B75D4CB0B4E2998B68EE4F5113B",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224080"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252777,18 +251263,10 @@
       "processingResult": "",
       "summary": "제안이유 자연의 보호와 자원의 보전을 위하여 자원순환은 법령으로 권장되어야 합니다. 폐기물 또는 재활용골재등의 공급계획 제출ㆍ승인, 폐기물의 인계ㆍ인수에 관한 사항과 폐기물처리현장정보 입력, 재활용 시작 및 완료 보고, 유해물질 함유량 및 토양오염도 등에 관한 사항을 재활용 준수사항에 포함토록 함(안 제13조의2제3항 후단 및 단서 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_501B311E612C4DAD904F4E177D0A85",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224101"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252813,18 +251291,10 @@
       "processingResult": "",
       "summary": "최근 하천이 홍수 방어와 용수 공급 등 치수ㆍ이수 기능에 더하여 시민의 휴식ㆍ여가, 문화ㆍ관광 및 지역경제 활성화를 위한 공간으로 그 역할이 확대되고 있음에도, 하천기본계획에 포함하여야 하는 사항에는 친수지구의 조성 및 활용에 관한 사항이 명시되어 있지 않아 문화ㆍ관광ㆍ레저 등을 위한 친수지구의 조성ㆍ활용방안을 기본계획 단계에서 검토하도록 명시할 필요가 있다는 지적이 있음. 하천기본계획에 친수지구의 조성 및 활용에 관한 사항을 포함하도록 함으로써 하천의 활용가치를 제고하려는 것임(안 제25조제4항제6호의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E1FBB5EC6C3942CF94C889891FADC7",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224104"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252849,18 +251319,10 @@
       "processingResult": "",
       "summary": "최근 「농촌공간 재구조화 및 재생지원에 관한 법률」과 「스마트농업 육성 및 지원에 관한 법률」 등이 제정되는 등 농업ㆍ농촌을 둘러싼 정책환경이 변화하고 있으며, 이에 따라 농업ㆍ농촌의 미래 성장동력 확보와 지속가능한 발전을 위한 공공부문의 역할이 확대되고 있음. 정책환경 변화에 능동적으로 대응하고 국가의 농업ㆍ농촌 정책을 효과적으로 뒷받침하기 위해서는 한국농어촌공사의 기능과 역할을 확대할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_09E8E09F5CB947E4A2AC959B58581A",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224095"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252885,18 +251347,10 @@
       "processingResult": "",
       "summary": "국내 바이오산업 규모는 2021년 약 48조원에 이르고 2017년부터 2021년까지 연평균 약 10% 증가하는 등 빠르게 성장하고 있으나, 해양바이오산업은 아직 시장형성의 초기 단계에 있어 지속적인 성장을 위한 제도적 기반을 마련할 필요가 있음. 한편, 현행법은 해양수산생명자원의 확보ㆍ관리에 관한 사항을 중심으로 규정하고 있어 해양수산생명자원을 적극 이용ㆍ활용할 수 있도록 해양바이오산업의 체계적인 육성과 지원을 위한 법적 근거를 마련할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B1979B2EC7DA4006AB775C7741868B",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224091"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2026-12",
@@ -252921,18 +251375,10 @@
       "processingResult": "",
       "summary": "미국, 독일, 영국, 프랑스 등에서는 일정한 조건을 부과하여 석방하는 제도를 운영하고 있음. 피의자 또는 피고인에 대한 구속영장 발부 단계에서 법원이 일정한 조건을 부과하여 석방을 명할 수 있도록 하고, 석방조건의 준수를 위한 관계기관의 협조 근거를 마련하고자 함.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_92D4E4E087AF4E0A90F4DBE4EB65E2",
-      "dailyChanged": true,
-      "dailyChangedDate": "2026-12-19",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224089"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     }
   ]
 }
