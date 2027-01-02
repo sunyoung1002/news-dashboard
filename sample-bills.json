@@ -1,6 +1,6 @@
 {
   "mode": "official",
-  "updatedAt": "2027-01-01 23:45",
+  "updatedAt": "2027-01-02 11:04",
   "items": [
     {
       "month": "2026-08",
@@ -268585,18 +268585,10 @@
       "processingResult": "대안가결",
       "summary": "현행법은 가맹본부의 불공정거래행위 등을 금지하고, 위반행위에 대한 시정조치와 손해배상책임 등을 규정하여 가맹본부와 가맹점사업자 간의 공정한 거래질서를 확보하도록 하고 있음. 가맹점사업자가 법원에 위반행위의 금지 또는 예방을 청구할 수 있도록 하고, 손해배상청구소송에서 자료제출명령 및 비밀유지명령 등에 관한 「독점규제 및 공정거래에 관한 법률」의 관련 규정을 준용하는 한편 비밀유지명령 위반에 대한 제재를 마련하여 가맹점사업자의 실질적인 피해구제를 강화하려는 것임(안 제37조의2 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_024220427DB24B569AE98E2B9FF93D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268621,18 +268613,10 @@
       "processingResult": "수정가결",
       "summary": "현행법은 제7조의3에서 일정 규모 이상의 건설공사를 도급하는 자(발주자를 포함하며, 이하 “도급인\"이라 한다)에 대한 임금 구분지급 제도를 규정하고 있었으나, 최근 건설공사를 포함한 도급인에 대한 임금 구분지급 의무에 관한 더 자세한 내용을 규정하는「근로기준법」일부개정법률안이 국회 본회의에서 의결(3.12.)되고, 공포(4.7.)되어 시행 예정이므로 현행법에서 규정하고 있는 관련 조문을 삭제하려는 것임(안 제7조의3 및 제26조제2항제1호부터 3호까지 삭제).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2N6O0W8W1V1T1U1S1T8O3P0N1M6M3",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "법사위 → 본회의",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268657,18 +268641,10 @@
       "processingResult": "대안가결",
       "summary": "최근 급격히 증가하는 모성보호 급여 지출이 ‘실업급여 계정’의 재정 부담으로 작용하고 있고 나아가 실업급여 본연의 고용안전망 기능이 위축될 우려가 있음. 사업장 규모가 영세할수록 보험료 부담이 실질적으로 높아지는 구조 하에서 다른 사회보험과 마찬가지로 산재보험료에 대한 지원 역시 필요한 상황임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_35121CB7BB47445997BFAEB9E80FA4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268693,18 +268669,10 @@
       "processingResult": "대안가결",
       "summary": "최근 모성보호 급여 지출이 급격히 증가하면서 ‘실업급여 계정’의 재정상황이 악화되고 있고, 나아가 실업급여 본연의 고용안전망 기능이 위축될 우려가 있음. 아울러 반복적인 구직급여 부정수급에 대한 제재를 강화하여 구직급여 부정수급을 효과적으로 방지하고 고용보험 재정의 건전성을 도모하려는 것임(안 제61조제5항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_91578C42BEBC4A8296D8B9882F2E66",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268729,18 +268697,10 @@
       "processingResult": "대안가결",
       "summary": "산업전환, AI 등 노동시장 구조 재편이 가속화됨에 따라 양질의 일자리를 지속적으로 창출할 수 있는 사회적 분위기를 조성해 우수한 고용 기반을 확보할 필요가 있음. 한편 정부는 기존 우수기업 선정제도를 기반으로 2027년 ‘행복한 일터 인증제’를 추진하는 등 우수한 노동환경을 조성하고 많은 일자리를 창출하는 우수기업에 대한 지원을 강화할 계획을 가지고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_723FDC71AFFD42AAA8BEFC890E611F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268765,18 +268725,10 @@
       "processingResult": "수정가결",
       "summary": "상이등급 결정 또는 퇴직 과정에서 중요한 사실이 누락되었거나 중대한 하자로 인하여 상이등급을 인정받지 못한 군인은 본인의 귀책사유가 없음에도 불구하고 상이연금을 지급받지 못하는 문제가 발생하고 있으므로 이에 대한 제도적 보완이 필요하다는 지적이 있음. 한시적으로 상이등급 결정 또는 퇴직 과정에서 중요한 사실이 누락되었거나 중대한 하자로 인하여 상이등급을 인정받지 못한 군인이 국방부장관에게 상이등급의 심의를 신청할 수 있도록 특례를 둠으로써 공무상 재해를 입은 군인에 대한 권리구제를 강화하려는 것임(안 제27조의3 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2N6M0K3J3K0S1R1P0N9W0X3W9U4W5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "법사위 → 본회의",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268801,18 +268753,10 @@
       "processingResult": "대안가결",
       "summary": "사업주가 근로자의 신청에 대해 무응답하거나 회신을 지연하는 경우 근로자가 육아휴직 개시 여부를 확신하기 어려워 육아휴직을 사용하는 데 어려움이 있을 수 있다는 의견이 있음. 「모자보건법」에 따라 의학적 사유에 의한 치료로 영구적인 불임이 예상되어 생식세포를 동결ㆍ보존하는 경우에도 ‘난임치료 등 휴가’를 사용할 수 있도록 하고, 육아휴직 신청ㆍ허용을 고지 방식으로 전환하며, 근로자가 고지기한 내 고지한 내용 중 요건에 부합하지 않는 사항을 사업주가 정해진 기간 내 알리도록 하는 등 관련 절차를 마련하여 저출산 대응 및 일ㆍ가정 양립에 기여하려는 것임(안 제18조의3 및 제19조 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_00F290BFF9764B41B777D94B7B8C0E",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268837,18 +268781,10 @@
       "processingResult": "대안가결",
       "summary": "분쟁조정 제도는 각각 근거 법령과 운영 체계가 상이하여 분쟁 접수ㆍ상담, 조정 이후 피해구제로 연계되는 통합적ㆍ체계적인 지원에는 한계가 있다는 지적이 제기되고 있음. 특히 중소기업의 거래 및 기술 관련 분쟁은 단순한 법률상 권리 다툼을 넘어 거래 중단, 기술 활용 제한, 매출 감소 및 경영 악화로 이어질 수 있는 구조적 피해 문제로서, 조정 성립 여부와 관계없이 피해기업의 경영안정을 지원할 수 있는 지원체계의 필요성이 커지고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2DF197A6C4614B63954A99B871EAEC",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268873,18 +268809,10 @@
       "processingResult": "대안가결",
       "summary": "현행법은 대규모유통업자의 부당한 상품대금 감액, 상품 수령 거부ㆍ지체, 부당반품, 판매촉진비용 전가 등 불공정행위를 금지하고, 위반행위에 대한 시정조치와 손해배상책임 등을 규정하고 있음. 납품업자등이 법원에 위반행위의 금지 또는 예방을 청구할 수 있도록 하고, 손해배상청구소송에서 자료제출명령 및 비밀유지명령 등에 관한 「독점규제 및 공정거래에 관한 법률」의 관련 규정을 준용하는 한편 비밀유지명령 위반에 대한 제재를 마련하여 납품업자등의 실질적인 피해구제를 강화하려는 것임(안 제35조의2 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_504AAACCCDBA4AD69F6EC1AC5C1511",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268909,18 +268837,10 @@
       "processingResult": "대안가결",
       "summary": "현행법은 공급업자의 구입강제, 경제상 이익 제공 강요, 판매목표 강제, 불이익 제공 등 대리점거래에서의 불공정행위를 금지하고, 위반행위에 대한 시정조치와 손해배상책임 등을 규정하고 있음. 대리점이 법원에 위반행위의 금지 또는 예방을 청구할 수 있도록 하고, 손해배상청구소송에서 자료제출명령 및 비밀유지명령 등에 관한 「독점규제 및 공정거래에 관한 법률」의 관련 규정을 준용하는 한편 비밀유지명령 위반에 대한 제재를 마련하여 대리점의 실질적인 피해구제를 강화하려는 것임(안 제29조의2 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C2C6ECBC6C3948BD9047E5CBF776F4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268945,18 +268865,10 @@
       "processingResult": "수정가결",
       "summary": "이를 위해서는 경제전반의 불확실성 제거, 금리인하 등의 거시경제적 여건 개선과 더불어 기업들이 현장에서 직면하는 각종 제도적 어려움을 해소해 줄 필요가 있음. 시장의 훈풍(薰風)을 기대했던 것과는 달리 일부 행위규제가 펀드조성과 투자단계에서 투자 의욕을 꺾는 사례가 다수 발생되면서 개선이 필요하다는 목소리가 대두되고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2M4N0V7T0U4S1S0R1S9Z2Y2Z5X8X0",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "법사위 → 본회의",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -268981,18 +268893,10 @@
       "processingResult": "대안가결",
       "summary": "주주환원 수준이 높은 국가일수록 기업가치가 높게 평가되나 한국의 주주환원 수준은 조사 대상 45개국 중 최하위권에 머물며 국내 주식시장 저평가의 주요 원인으로 지적받고 있음. 연 1회의 결산기를 정한 주권상장법인이 기존 분기배당 외에도 회사의 경영환경을 고려하여 정관 또는 이사회에서 정한 바에 따라 자유롭게 배당할 수 있도록 수시배당을 추가로 도입함으로써 가계 자산이 금융투자상품 중심으로 배분되도록 유도하여 자본시장으로의 자금 유입을 촉진하고, 주주환원 증가 및 고령층의 안정적인 소득 확보에 기여하고자 함(안 제165조의12 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1B03E6DF4F974B6F8AC436E4E8AA95",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -269045,18 +268949,10 @@
       "processingResult": "",
       "summary": "동의 이전 동의내용ㆍ방법 고지의무, 행사 이전 동의결과 통지의무, 동의절차ㆍ결과 관련서류 보관의무를 신설하고(안 제12조의6), 통지ㆍ공지 및 서류 보관의무를 위반할 시 과태료를 부과할 수 있도록 하여(안 제43조제6항) 광고ㆍ판촉행사 사전동의 관련 불공정 관행들을 근절하고자 함. 거래상대방 구속행위를 현행법상 징벌적 손해배상 대상에 추가하여(안 제37조의2제2항) 위법행위 억지력 및 피해구제의 실효성을 강화하고자 함.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A08550CE8F54087AB2B15F979892D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -269081,18 +268977,10 @@
       "processingResult": "",
       "summary": "최근 인공지능 기술이나 전자ㆍ통신기기를 이용하여 시험 중에 문제나 정답에 관한 정보를 생성하거나 외부와 주고받는 등 부정행위 수법이 지능화되고 있음. 부정행위는 시험의 공정성을 크게 해친다는 점에서 일반적인 부정행위와 구별하여 엄정하게 대응할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1F6F7F14A52645BFB301D34B1CFE33",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -269117,18 +269005,10 @@
       "processingResult": "",
       "summary": "국가 균형발전과 국민의 복리 증진에 기여하기 위하여 종전의 전라남도와 광주광역시를 각각 폐지하고, 전남광주통합특별시를 설치하는 등의 내용으로 「전남광주통합특별시 설치를 위한 특별법」이 제정ㆍ시행(2026. 시행)됨에 따라, 지방자치단체 및 지방자치단체의 장의 범위에 각각 ‘통합특별시’ 및 ‘통합특별시장’을 명시하는 등 통합특별시의 출범에 따른 지방행정체제 개편 사항을 체계적으로 반영하려는 것임(안 제6조의2제1항 및 제16조제2항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EF5EBB19C60540838A56014DCAF080",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -269153,18 +269033,10 @@
       "processingResult": "",
       "summary": "2026년 12월 31일 시행 예정인 「가맹사업거래의 공정화에 관한 법률」은 가맹점사업자단체가 공정거래위원회에 등록하려는 경우 등록에 필요한 서류를 갖추어 신청하고 심사를 거치도록 하고 있음. 이를 통해 가맹점사업자단체의 행정절차 부담을 줄여 등록을 활성화하고, 거래조건 협의 과정에 가맹거래사의 전문성을 활용하여 가맹점사업자의 협상력을 높이려는 것임(안 제28조제7호 및 제8호 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CBE40B5E9A7F40658148AEF1866858",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -270589,30 +270461,10 @@
       "processingResult": "",
       "summary": "현행법은 만 12세 이하 아동의 보호ㆍ양육 서비스를 제공하는 가사근로자에 대하여 가사서비스 제공기관이 사전에 범죄경력을 조회하도록 의무화하고 있으나, 이를 위반한 경우 시정명령이나 과태료 등 어떠한 제재 규정도 없어 아동 보호 장치의 실효성이 떨어지는 문제가 있음. 범죄경력조회 의무를 위반하여 만 12세 이하 아동의 보호ㆍ양육 서비스를 제공하게 한 경우를 시정명령 대상에 추가하고, 300만원 이하의 과태료 부과 대상에 포함하려는 것임(안 제23조제1항제6호의2 및 제28조제2항제1호의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C4B694FF5F5F45C28FAA58CBEE7858",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -270861,18 +270713,10 @@
       "processingResult": "",
       "summary": "정부는 수도권 집중을 완화하고 국가균형발전을 실현하기 위하여 공공기관 지방이전을 추진해 왔으며, 전북특별자치도에는 국민연금공단과 그 기금운용본부가 이전하여 연기금ㆍ자산운용 특화 기반이 형성되었음. 전국의 건설근로자를 대상으로 퇴직공제 및 복지사업을 수행하는 기관인 만큼 지방 이전을 통해 지역 건설현장과의 연계를 강화하는 데에도 기여할 수 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2F6M0N9L2M1K0L9J5K5S0Q3R6P5Q3",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -270897,18 +270741,10 @@
       "processingResult": "",
       "summary": "과태료 조항은 두 수단을 ‘설치ㆍ운영하지 아니하거나, 애플리케이션을 활용하지 아니한 자’로 병렬 부정해 어느 한쪽만 이행해도 문언상 과태료 대상이 되는 모순이 발생하고 있음. 조문을 정비하여 해석상 오류의 소지를 해소하려는 것임(안 제26조제2항제8호의2).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_94125A66A7344B5297778C92FD501C",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -271129,18 +270965,10 @@
       "processingResult": "",
       "summary": "특히 도급계약을 체결할 때 해당 수당을 공사원가에 별도로 계상하지 않고 총액에 포함해 계약서를 작성하고 있어, 해당 수당이 누락되거나 삭감되어 정당하게 지급되지 못하고 있음. 도급계약 체결 시 공휴일수당, 휴일근로수당 및 연차수당을 도급금액 산출내역서에 별도로 계상하고, 실제 지출액과의 차액을 정산하도록 의무화하며, 위반 시 시정명령을 할 수 있도록 하여 건설노동자의 정당한 임금 수급권을 보장하려는 것임(안 제22조의4 신설, 제81조제4호).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_57854B85B2754A27AC87FF16D60D2B",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -271165,18 +270993,10 @@
       "processingResult": "",
       "summary": "이들 조합은 조합원에게 보증, 융자 및 공제사업 등을 제공하여 건설산업의 건전한 발전을 지원하기 위하여 설립된 기관임. 한편, 「농업협동조합법」 및 「전기공사공제조합법」 등 유사 협동조직 관련 법률에서는 조합의 자율적 운영을 존중하면서도 조합원의 권익 보호와 건전한 운영을 위하여 정부의 감독 및 시정조치 등에 관한 근거를 마련하고 있는 만큼, 건설 관련 공제조합에 대해서도 자율성과 책임성이 조화를 이룰 수 있도록 감독체계를 정비할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8A22AB0D1DAE458AB650A2A33DF320",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -272629,30 +272449,10 @@
       "processingResult": "",
       "summary": "현행법 제28조의7은 본문의 납부담보 제공에 관하여 「국세징수법」 제18조부터 제23조까지의 규정을 준용하도록 하고 있음에도, 조문 제목은 ‘「국세기본법」의 준용’으로 되어 있어 제목과 본문이 불일치함. 제28조의7의 제목을 ‘「국세징수법」의 준용’으로 정비하여 본문의 내용과 일치시키려는 것임(안 제28조의7).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_07A6BEAC4F774733BF8621A25C5B7A",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -272677,18 +272477,10 @@
       "processingResult": "",
       "summary": "현행법의 “공단”이라는 약칭은 ‘근로복지공단’만 의미함에도 제28조제2항(징수금의 체납처분 등)에는 ‘국민건강보험공단’을 의미해야 할 곳에 “공단”으로 잘못 기재되어 해석상 오류를 야기하고 있음. 공매 의제 주체를 현행법상 ‘국민건강보험공단’의 약칭인 “건강보험공단”으로 바로잡으려는 것임(안 제28조제2항 후단).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_01DBE77D37C34ABDBEBFE5E795A19E",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -273245,30 +273037,10 @@
       "processingResult": "",
       "summary": "현행법은 고용보험에 가입한 예술인과 노무제공자에게 구직급여와 출산전후급여등을 지급하고 있으나, 육아휴직 제도가 적용되지 않아 출산전후급여 이후 자녀를 양육하는 기간에는 고용보험에서 받을 수 있는 지원이 없음. 아울러 같은 자녀에 대하여 육아수당과 육아휴직 급여 등을 중복하여 받지 않도록, 어느 쪽을 먼저 받았는지와 관계없이 이미 받은 금액을 빼고 지급하도록 하려는 것임(안 제6조제2항, 제70조제6항 및 제77조의11 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_01EEBCB51CA54DCFADCED11B54C2A6",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -273293,30 +273065,10 @@
       "processingResult": "",
       "summary": "예술인 및 노무제공자인 피보험자가 자녀를 양육하는 경우 육아수당을 지급할 수 있는 근거를 마련하고, 그 비용을 실업급여의 보험료로 충당할 수 있도록 하려는 것임. 같은 자녀에 대하여 육아수당 등을 받은 후 육아휴직 급여를 받는 경우에는 이미 받은 금액을 빼고 지급하고, 육아휴직 급여 등을 먼저 받은 경우에도 그 받은 금액을 빼고 육아수당을 지급하도록 하는 한편, 부정수급에 대한 지급 제한 및 반환명령, 관계 기관에 대한 자료 제공 요청, 벌칙 등 제도 운영에 필요한 사항을 정비하려는 것임(안 제77조의4제2항 및 제77조의9제2항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5208A072A765498EB716DAB6BA4805",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -273341,18 +273093,10 @@
       "processingResult": "",
       "summary": "민간근로자도 공무원과 같이 유급 난임치료휴직을 신청할 수 있도록 하여 근로자의 일과 가정 양립을 지원하려는 것임(안 제70조 등). 참고사항 이 법률안은 이주희의원이 대표발의한 「남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률 일부개정법률안」(의안번호 제24292호)의 의결을 전제로 하는 것이므로 같은 법률안이 의결되지 아니하거나 수정의결되는 경우에는 이에 맞추어 조정되어야 할 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5CCA2C7EC100421D999E7416A729E9",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -274693,18 +274437,10 @@
       "processingResult": "",
       "summary": "현행법은 제5조의 광역지방자치단체장 열거에 「지방자치법」상 “통합특별시장”과 “특별자치시장”을 누락하고 있어 이를 현행 지방자치 체계에 맞게 반영하려는 것임(안 제5조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_DE85C9C2CAC343E58A1F3A981A900D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -274729,18 +274465,10 @@
       "processingResult": "",
       "summary": "아울러 정부의 지원을 의무로 정하고 그 범위에 직무개발과 훈련을 포함하여, 숙련 노동자가 안정적으로 일하도록 하려는 것임. 정년연장에 따른 정부의 상담ㆍ자문ㆍ지원 대상에 직무개발 및 훈련을 추가함(안 제22조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3CF89400004A4E54ADEDDFFC84F56B",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -274765,18 +274493,10 @@
       "processingResult": "",
       "summary": "현행법은 사업주로 하여금 근로자의 정년을 60세 이상으로 정하도록 하고, 고용노동부장관이 정년퇴직자를 재고용 또는 고용안정에 필요한 조치를 시행하는 사업주에게 필요한 지원을 할 수 있도록 하고 있음. 연금제도와 노동시장의 구조적 변화를 살펴볼 때, 고령자의 안정적 고용보장을 위한 제도적 장치가 시급하다는 지적이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_T2S5Q0Q4M2N9L1K1K3I4J5R7S8Q2Q1",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -274801,18 +274521,10 @@
       "processingResult": "",
       "summary": "한편, 2025년 기준 65세 이상 고령자의 고용률은 39.5%로 2015년보다 9.1%p 상승하는 등 고령자의 경제활동 참여도 지속적으로 확대되는 추세임. 이처럼 고령자의 경제활동 참여가 확대되고 인구구조가 빠르게 변화하고 있음에도 현행 법정 정년은 60세에 머물러 있어, 변화하는 노동시장 환경에 부응하고 고령자의 계속적인 경제활동을 뒷받침하기에는 한계가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D7C39F002EEC4E48BFFF35C3ADF761",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -275845,18 +275557,10 @@
       "processingResult": "",
       "summary": "제안이유 공무상 재해를 입은 공무원에 대한 국가의 보상 및 예우를 강화하기 위하여 위험직무순직유족연금의 지급률과 사망조위금 산정을 위한 최저 보상기준 금액을 인상하고, 매년 3월 20일을 공무상 재해 공무원의 날로 정하며, 공무상 재해 공무원의 원활한 직무복귀를 지원하기 위하여 재활급여의 지급 기간과 대상을 확대하고, 단계적 복귀지원 근거를 마련하며, 급여에 관한 심사의 전문성과 신속성을 제고하기 위하여 공무원재해보상심의회 및 공무원재해보상연금위원회의 위원 정수를 확대하며 재처분 시 심의절차를 간소화하는 한편, 공무원 재해보상 제도 운영의 신뢰성을 확보하기 위하여 급여의 부정수급에 대한 제재수단을 확대하는 등 현행 제도의 운영상 나타난 일부 미비점을 개선ㆍ보완하려는 것임. 2) 공무원재해보상심의회의 위원 수를 100명에서 200명으로, 공무원재해보상연금위원회의 위원 수를 50명에서 100명으로 각각 확대함.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0E72D75C73D14A9CA99B5A297F79A7",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -275881,18 +275585,10 @@
       "processingResult": "",
       "summary": "현행법은 인사혁신처에 공무원재해보상심의회를 두어 공무수행사망자의 인정에 관한 사항과 급여 결정에 관한 사항 등을 심의하도록 하고, 국무총리 소속으로 공무원재해보상연금위원회를 두어 급여 등에 관하여 이의가 있는 사람이 심사를 청구할 수 있도록 함. 심의와 청구의 증가 및 전문화에 효과적으로 대응하기 위하여, 공무원재해보상심의회와 공무원재해보상연금위원회의 위원을 증원하여야 한다는 의견이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_469ADDC699DF42F4AB406F41E3C116",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -276141,18 +275837,10 @@
       "processingResult": "",
       "summary": "제안이유 법원 소송절차에서 보호조치가 결정된 피해자의 주소 등이 송달이나 기록 열람ㆍ복사 과정에서 가해자에게 노출되어 중대한 피해가 발생하고 있으나, 피해자가 국가기관 내부의 과실을 입증하기 어려워 국가배상 청구가 사실상 어려움. 법령에 따라 보호조치가 결정된 개인정보가 공무원의 직무집행 중 권한 없는 사람에게 제공되거나 공개되어 손해가 발생한 경우 공무원의 과실을 추정하도록 하려는 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_95E58DBD50654B78BDE9E80C1EB477",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -276373,18 +276061,10 @@
       "processingResult": "",
       "summary": "상속 순위가 바뀌는 가족 변동 시에는 반드시 수령자를 재신청하도록 법에 명시해야 한다는 지적이 제기되고 있음. 상속 순위가 바뀌는 가족 변동 시에는 기존에 지정된 수령인의 효력을 상실시키고, 반드시 수령자를 재신청하도록 법에 명시하여 유족들의 혼란을 원천 차단하려는 것임.(안 제35조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2N6N0L6M3L0L0T9T3S6Q2R4Y6W4V8",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -276409,18 +276089,10 @@
       "processingResult": "",
       "summary": "현행법은 군 복무 중 질병 또는 부상을 입은 병사 등에 대한 보상을 확대하기 위해 기존 「군인연금법」상의 장애보상금 제도를 개편하여 군인의 재해보상 수준을 현실화한 법률임. 이를 통해 병사, 지원에 의하지 아니하고 임용된 부사관 등의 경우 일반장애를 입은 경우에도 장애보상금을 지급하도록 하는 등 의무복무자에 대한 장애보상 측면은 대폭 향상되었음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2D6C0B3Z2I4G1H7F2E5M3L4M8K2J9",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -276977,18 +276649,10 @@
       "processingResult": "",
       "summary": "현행법은 기후변화영향평가의 실시와 협의 절차만을 규정하고 있을 뿐, 협의 내용의 이행 의무, 사후 조사, 조치명령 등 사후관리에 관한 규정을 두고 있지 아니하여 사업자가 협의 과정에서 제시한 온실가스 감축 방안을 이행하지 아니하더라도 이를 확인하거나 시정을 명할 수 있는 법적 수단이 미비하다는 지적이 제기되고 있음. 기후변화영향평가를 실시하는 자에게 기후변화영향평가 협의 내용을 이행할 의무를 부과하고, 사업 착공 후 온실가스 배출량 및 감축 이행 현황을 조사ㆍ통보하도록 하며, 협의 내용 불이행 또는 온실가스 배출량 현저 초과 시 조치명령 및 과태료 부과가 가능하도록 사후관리 체계를 마련함으로써 기후변화영향평가 제도의 실효성을 확보하려는 것임(안 제23조의2부터 제23조의4까지 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A65B761D11F046D486B8F1CD608D77",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -277013,18 +276677,10 @@
       "processingResult": "",
       "summary": "법률은 국민의 권리ㆍ의무와 일상생활에 밀접한 영향을 미치는 규범인 만큼 누구나 그 내용을 쉽게 이해할 수 있도록 알기 쉬운 용어로 표현할 필요가 있음. 그동안 어려운 법률용어를 정비하려는 노력이 지속되어 왔으나, 여전히 법률에는 우리말로 바꾸어 쓸 수 있는 외래어ㆍ외국어가 남아 있어 이에 대한 정비가 필요함.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F4A555FD1E2C4235BE63DBFB566C76",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -277049,18 +276705,10 @@
       "processingResult": "",
       "summary": "현행법은 탄소중립 사회로의 이행과 녹색성장에 관한 교육ㆍ홍보를 확대 의무를 정하고 있음에도, 구체적인 교육주체나 대상, 보고 의무 등에 대한 규정이 미흡하다는 지적이 지속적으로 제기되어 왔음. 탄소중립 정책의 효과적 이행을 위하여 정책을 입안하고 집행하는 공무원과 공공기관 직원 등에 대하여 탄소중립 교육을 실시하도록 함으로써 기후위기 대응의 정책 일관성과 전문성을 담보하는 토대를 강화하고자 함(안 제67조제4항 후단 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9B244F1C0CED45BFB9B17FDBE637E0",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -278037,30 +277685,10 @@
       "processingResult": "",
       "summary": "현행법은 근로자가 고용상 성차별, 직장 내 성희롱, 배우자 출산전후휴가, 육아휴직, 육아기 근로시간 단축, 가족돌봄휴직ㆍ휴가 등에 관하여 고충을 신고한 경우 사업주가 노사협의회에 고충의 처리를 위임하는 등 자율적인 해결을 위하여 노력하도록 규정하고 있음. 위와 동일한 취지로 신설된 난임치료휴가, 배우자 유산ㆍ사산휴가, 가족돌봄 등을 위한 근로시간 단축에 관한 사항은 누락되어 있어 일ㆍ가정 양립 지원 제도 간 보호의 불균형이 발생하고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_16BBDC0B6190444A88926F2A69EF64",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -278085,18 +277713,10 @@
       "processingResult": "",
       "summary": "현행법상 근로자는 난임치료를 위하여 6일의 휴가를 사용할 수 있고, 이 중 최초 4일에 대하여만 난임치료휴가 급여가 지급됨. 민간근로자의 경우에도 공무원과 같이 난임치료휴직을 신청할 수 있도록 하여 근로자의 일과 가정 양립을 지원하려는 것임(안 제18조의5 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8A7027A9AB3B49BC9B2DB7D3B68EE5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -280501,18 +280121,10 @@
       "processingResult": "",
       "summary": "현행 지원시책만으로는 거래 현장에서 연동약정의 체결과 이행을 유도하는데 한계가 있음. 납품대금 연동제의 실효성을 높이기 위해 위탁기업의 참여를 유도하고 수탁기업이 체감할 수 있는 지원을 확대할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_64028AB1283C444FAA367CBCE57521",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -280537,18 +280149,10 @@
       "processingResult": "",
       "summary": "기술자료 유용행위로 얻는 이익에 비해 손해배상 시 수탁기업이 부담한 연구개발 비용이나 기술자료의 가치훼손 등이 충분히 고려되지 못해 배상액이 경미한 등 현행 제재의 실효성이 부족하여 이를 강화할 필요가 있다는 지적이 있음. 기술자료 유용행위에 대해 5년 이하의 징역 또는 재산상 이득액의 2배～10배 상당의 벌금형에 처하고, 법원이 손해배상액을 정할 때 연구개발비나 기술자료의 시장가치 하락분, 기대이익 감소분을 고려하도록 하며, 유용행위에 대한 징벌적 손해배상의 한도를 현행 5배 이내에서 10배 이내로 상향하고 최대 100억원의 과징금을 부과할 수 있도록 하는 등 제재조치를 강화하여 기술자료 유용행위의 예방에 기여하려는 것임(안 제40조의2제2항제2호 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2C6C0A8B3X1Y1W5W4U5T3U2B9C1B0",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -281861,18 +281465,10 @@
       "processingResult": "",
       "summary": "국가 균형발전과 국민의 복리 증진에 기여하기 위하여 종전의 전라남도와 광주광역시를 각각 폐지하고, 전남광주통합특별시를 설치하는 등의 내용으로 「전남광주통합특별시 설치를 위한 특별법」이 제정ㆍ시행(2026. 시행)됨에 따라, 지방자치단체 및 지방자치단체의 장의 범위에 각각 ‘통합특별시’ 및 ‘통합특별시장’을 명시하는 등 통합특별시의 출범에 따른 지방행정체제 개편 사항을 체계적으로 반영하려는 것임(안 제13조제2항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_FDEFCA856BAC4779B2EA18A738E3EB",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -282373,18 +281969,10 @@
       "processingResult": "",
       "summary": "제안이유 현행법은 사업자 간 부당한 공동행위를 금지하고, 이를 위반한 경우 시정조치 및 과징금 부과 등의 처분을 할 수 있도록 하여 사업자 간 부당한 공동행위를 방지하고 공정한 경쟁질서를 확립하고 있음. 부당한 공동행위로 인상된 가격을 경쟁이 회복되는 수준으로 재결정하도록 하는 가격재결정 명령을 도입하고, 5년간 2회 이상 공동행위를 한 사업자에 대해서는 관계 행정기관의 장에게 사업의 등록ㆍ허가ㆍ인가ㆍ면허의 취소 또는 영업정지 등 필요한 조치를 요청할 수 있도록 하여 처분의 실효성을 높이려는 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_56C933800B894C789ECCDC92C983A5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -282409,18 +281997,10 @@
       "processingResult": "",
       "summary": "현행법은 사익편취행위에 대한 규제 조항을 두어 공시대상기업집단에 속하는 국내 회사로 하여금 동일인 및 그 친족인 특수관계인, 해당 동일인 등이 발행주식총수의 20% 이상을 소유한 국내 계열회사, 또는 해당 계열회사가 단독으로 발행주식총수의 50%를 초과하여 소유하는 자회사를 대상으로 정상적인 조건보다 유리한 거래를 제공하는 등의 방법으로 부당한 이익을 귀속시키는 행위(사익편취)를 금지하고 있음. 아울러 거짓 자료 제출 등으로 공시대상기업집단 지정에서 제외된 경우, 공정거래위원회가 공시대상기업집단으로 지정ㆍ통지하였어야 하는 날에 지정ㆍ통지된 것으로 의제하고, 그 이후 계열회사로 편입되어야 할 사유가 발생한 경우에는 해당 사유가 발생한 날이 속하는 달의 다음 달 1일에 편입ㆍ통지된 것으로 의제함으로써 미지정기간에도 사익편취 규제가 적용될 수 있도록 함(안 제47조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B18928A952DB45C38683B72FAF1D82",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -282445,18 +282025,10 @@
       "processingResult": "",
       "summary": "최근 국민의 생활과 직접적으로 연관되어 있는 설탕, 밀가루, 돼지고기 등의 품목에서 사업자의 담합이 적발되는 사례가 발생하고 있음. 연료, 식료품 등 기본적 생활에 필요한 생활필수품목과 관련된 부당한 공동행위가 있는 경우 과징금의 상한을 매출액의 40%로 상향하는 한편, 부당한 공동행위를 한 자에 대하여는 또 다른 부당한 공동행위를 방지하기 위하여 5년간 공정거래위원회가 관련 자료의 제출을 명할 수 있도록 함으로써 생활필수품목에 대한 담합을 예방하고 사업자의 책임을 강화하고자 함(안 제41조의2 및 제43조제2항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Z2X6F0D3C2D7C1K4I2H0I0G6O9N2M5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -282481,18 +282053,10 @@
       "processingResult": "",
       "summary": "아울러, 5년간 2회 이상 공동행위를 한 사업자에 대해서는 관계 행정기관의 장에게 사업의 등록ㆍ허가ㆍ면허의 취소 또는 영업정지 등 필요한 조치를 요청할 수 있도록 함으로써 부당한 공동행위에 대한 억지력을 강화하고자 함. 반복 담합을 근절하기 위하여 5년간 2회 이상 공동행위를 한 사업자에 대하여 공정거래위원회가 관계 중앙행정기관의 장이나 지방자치단체의 장에게 해당 사업의 등록？허가？인가？면허 등의 취소, 영업의 정지, 그 밖에 필요한 조치를 명하도록 요청할 수 있도록 하고, 관계 중앙행정기관의 장, 지방자치단체의 장은 요청을 받은 경우 처리 결과를 공정거래위원회에 통보하도록 함(안 제43조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5FB6DD223DF6434C9EE9BC36FBE29F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -282517,18 +282081,10 @@
       "processingResult": "",
       "summary": "국가 균형발전과 국민의 복리 증진에 기여하기 위하여 종전의 전라남도와 광주광역시를 각각 폐지하고, 전남광주통합특별시를 설치하는 등의 내용으로 「전남광주통합특별시 설치를 위한 특별법」이 제정ㆍ시행(2026. 시행)됨에 따라, 지방자치단체 및 지방자치단체의 장의 범위에 각각 ‘통합특별시’ 및 ‘통합특별시장’을 명시하는 등 통합특별시의 출범에 따른 지방행정체제 개편 사항을 체계적으로 반영하려는 것임(안 제122조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_289F7A2AAFE24257BD9E39C873A107",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -282553,18 +282109,10 @@
       "processingResult": "",
       "summary": "중소기업ㆍ소상공인 등이 공동으로 협상하는 행위를 이유로 한 보복조치 금지 규정을 신설하여 경제적 약자를 보다 두텁게 보호하고자 함(안 제40조의6 신설). 한편, 현행법은 노동조합ㆍ노무제공자 등의 단체행동의 경우에도 사업자적 성격을 갖는 경우 사업자단체 금지행위 등 공정거래법 적용 대상이 될 수 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2D6C6F6A79AD489DA3D890DCD9953C",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -284549,18 +284097,10 @@
       "processingResult": "",
       "summary": "해당 의안 정보를 찾을 수 없습니다.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_185E433271074DBE9A30536CAD251F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -284585,18 +284125,10 @@
       "processingResult": "",
       "summary": "현행법은 소송관계인이 생명, 신체의 위해가 있다는 소명을 하여 신청하면 주소 등 개인정보 보호조치를 할 수 있도록 함. 법원이 위해의 우려를 알게 된 경우에도 당사자 신청이 없으면 직권으로 보호조치를 할 수 있는 근거가 없음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A1D7E4D1154C4DF788469F87665212",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -285713,30 +285245,10 @@
       "processingResult": "",
       "summary": "현행법은 산업재해 예방조치를 수행할 능력을 갖춘 사업주, 이른바 ‘적격 수급인’에게만 사업을 도급하도록 규정하고 있으나, 적격 수급인의 적격성 판단 기준과 선정 절차가 법령상 명확히 제시되어 있지 않아, 절차적 의무보다는 결과적 의무만을 강조하는 구조로 운영되고 있음. 적격하지 않은 수급인에게 사업을 도급한 경우에 대한 벌칙 규정이 부재하여 법 집행의 실효성이 낮다는 지적이 지속적으로 제기되어 왔음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F0B721DEBE4943F4BCE1D570E8D658",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -285761,18 +285273,10 @@
       "processingResult": "",
       "summary": "최근 인공지능 기술이나 전자ㆍ통신기기를 이용하여 시험 중에 문제나 정답에 관한 정보를 생성하거나 외부와 주고받는 등 부정행위 수법이 지능화되고 있음. 부정행위는 시험의 공정성을 크게 해친다는 점에서 일반적인 부정행위와 구별하여 엄정하게 대응할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B8B09E07A87245828421D829565110",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -285797,18 +285301,10 @@
       "processingResult": "",
       "summary": "늘어난 도보 시간이 배달 예정시간에 반영되지 않으면 이를 만회하기 위한 과속이나 신호위반을 유발할 우려가 있어 산업재해 위험이 커짐. 이동통신단말장치로 이륜자동차 배달을 중개하는 자는 공동주택 출입 제한 등으로 시간이 추가로 드는 경우 이를 배달 예정시간에 반영하도록 하고, 그로 인한 지연이나 배달 거절ㆍ중단을 이유로 업무 배정의 제한, 평가상 불이익, 계약 해지 등 불리한 처우를 하지 못하도록 함으로써 배달종사자의 산업재해를 예방하려는 것임(안 제78조제2항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_95D9CBB0FF9842E1A3465CF4833B93",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -285833,18 +285329,10 @@
       "processingResult": "",
       "summary": "제41조의 제목을 “고객 등 제3자의 폭언 등으로 인한 건강장애 예방조치 등”으로 정비하고, 고객 등 제3자의 폭언등으로 건강장해가 발생하거나 발생할 현저한 우려가 있는 경우 사업주가 취해야 할 조치에 제3자와의 분리, 휴게시간 연장, 치료 및 상담 지원, 피해구제 절차 안내 등을 명시하려는 것임. 아울러 국가와 지방자치단체가 고객 등 제3자의 폭언등으로 건강장해가 발생하거나 발생할 현저한 우려가 있는 근로자에게 법률 상담, 치료 및 상담 지원, 피해구제 절차 안내 등 필요한 지원을 할 수 있도록 함으로써 제3자에 의한 폭언등으로부터 근로자의 건강권을 보다 두텁게 보호하려는 것임(안 제41조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2P6N0O9M0M9L1T5T3R4S0R6R5P7Q6",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -285869,18 +285357,10 @@
       "processingResult": "",
       "summary": "산업재해가 질병과 부상 중 어느 것으로 행정적으로 분류되어 표기되는지에 따라 향후 법적 판단에 영향을 미칠 수 있는데, 현행 「산업안전보건법 시행규칙」의 산업재해조사표는 상해 종류를 표기하도록 하고 있음에도 이를 판단하기 위한 구체적인 기준과 절차가 미비하여 혼선이 발생할 우려가 있다는 지적이 있음. 사업주가 기록ㆍ보고하도록 하는 사항으로 산업재해의 유형을 추가하고, 산업재해의 유형을 분류하기 위한 판단기준 및 절차 등에 필요한 사항은 고용노동부령으로 정하도록 함으로써 산업재해 유형 분류의 정확성과 객관성을 제고하려는 것임(안 제57조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_63A056C061B94C0B91A281668F278F",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -285905,18 +285385,10 @@
       "processingResult": "",
       "summary": "한편, 현행법은 도급인에게 유해·위험한 작업으로부터 하청노동자의 산업재해를 예방하기 위해 산업재해 예방을 위한 조치를 할 수 있는 능력을 갖춘 사업주에게 도급하도록 의무를 부여하고 있으나, 구체적인 선정 기준이 없어 실효성이 다소 제한되는 측면이 있음. 사업주로 하여금 산업재해 예방을 위한 조치를 할 수 있는 능력을 갖춘 적격 수급인을 선정하도록 하고, 고용노동부장관은 산업재해 예방에 필요한 안전보건관리체제, 안전보건조치 능력 등에 관한 업종별 기준을 정하여 사업주에게 지도ㆍ권고할 수 있도록 하여 적격 수급인 선정 의무의 실효성을 담보하고, 하청노동자의 안전한 일터를 조성하고자 함(안 제61조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0B847A672D9F41DE9325B4DE9645E9",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -285941,18 +285413,10 @@
       "processingResult": "",
       "summary": "현행법은 근로자대표가 소속 사업장의 근로자를 명예산업안전감독관으로 추천하는 경우 고용노동부장관은 추천된 사람을 반드시 위촉하도록 규정하고 있음. 이 경우 명예산업안전감독관의 작업중지 요청 남발로 공정 운영에 차질이 발생하거나, 다수의 명예산업안전감독관이 사업장 감독에 참여해 주관적 의견을 개진함으로써 근로감독관의 사실관계 확인에 어려움이 커질 수 있으며, 명예산업안전감독관에 대한 체계적인 관리와 교육훈련 등 실질적인 지원에도 한계가 있다는 우려가 제기되고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BFC95C37FE584B39AC01FD23732786",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -288189,18 +287653,10 @@
       "processingResult": "",
       "summary": "「산업안전보건법」은 지도사에 관하여 일부만을 규정하고 있을 뿐, 지도사의 권리와 의무, 법인ㆍ사무소의 설치, 지도사 협회 등 제도운영 전반에 필요한 사항은 체계적으로 정립되어 있지 아니함. 지도사의 품위유지의무와 성실의무, 금지 행위, 손해배상책임 등 의무에 관하여 규정함(안 제14조부터 제19조까지).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6C387CEF02E844499C4B81771A59CE",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -288337,18 +287793,10 @@
       "processingResult": "",
       "summary": "아울러 전자문서에 의한 소집통지에 동의한 주주에 대해서는 개별 소집통지를 공고로 갈음할 수 없도록 하려는 것임. 이를 통해 전자적 주주총회 소집통지를 활성화하고, 소액주주의 주주총회 관련 정보 접근성을 높여 주주총회 참여 및 실질적인 의결권 행사를 보장하려는 것임(안 제363조제8항 및 제542조의4제1항 단서 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BB90006E675345208CA3055A1DE065",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -288373,18 +287821,10 @@
       "processingResult": "",
       "summary": "해당 정보의 영문 제공에 관한 의무가 명시되어 있지 않아 외국인 투자자 비중이 높은 상장회사에서도 외국인 투자자가 주주총회 안건을 충분히 검토하고 실질적으로 의결권을 행사하는 데 어려움이 있음. 이를 통해 외국인 투자자의 정보 접근성을 높이고 실질적인 주주권 행사를 보장하는 한편, 국내 자본시장의 투명성과 국제적 신뢰도를 제고하려는 것임(안 제542조의4제4항 및 제5항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7B1AA3A4B34545359E0606CCC1D6A4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -288409,18 +287849,10 @@
       "processingResult": "대안반영폐기",
       "summary": "현행법은 15세 미만자의 사망을 보험사고로 한 보험계약을 무효로 규정하고 있음. 15세 미만자도 재난안전법에 따른 재난으로 인한 사망을 보험사고로 하여 지방자치단체 등이 단체보험을 체결하는 경우 피보험자가 될 수 있도록 예외를 규정함으로써 사회안전망의 모순을 해소하고 재난 피해자에 대한 공적 보호를 강화하려는 것임(안 제732조 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_47A67D3886CF4549AE4D738D816D11",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -288445,18 +287877,10 @@
       "processingResult": "대안반영폐기",
       "summary": "현행법은 보험금을 목적으로 피보험자의 생명을 해치는 범죄를 예방하기 위하여 15세 미만자, 심신상실자 또는 심신박약자의 사망을 보험사고로 하는 보험계약을 원칙적으로 무효로 하고 있음. 이 규정은 지방자치단체가 재난 피해를 입은 주민을 지원하기 위하여 가입하는 시민안전보험에도 적용되고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3AC0E8B9670340EA9ED3702B3577A7",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -290385,18 +289809,10 @@
       "processingResult": "",
       "summary": "최근 지방자치단체가 재난 등으로 피해를 입은 주민을 지원하기 위하여 시민안전보험에 가입하는 등 공익적 성격의 단체보험이 확대되고 있으나, 이러한 단체보험의 경우에도 현행법에 따라 15세 미만자의 사망에 대해서는 보험금이 지급되지 않고 있음. 안 제732조제2호에 따라 15세 미만자가 단체보험의 피보험자가 되는 경우에는 그 상속인을 보험수익자로 하도록 함(안 제735조의3제4항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CA0EE48CF3CB4D8CB528B91E8EC385",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -290449,18 +289865,10 @@
       "processingResult": "",
       "summary": "최근 정부에서 가업상속공제에 대한 혜택은 늘리되, 그 대상을 엄격히 제한하는 정책을 추진함에 따라 전기공사업이 가업상속공제 대상에서 제외될 것으로 우려됨. 대표적인 기술집약형 전문시공업으로 장기간 보유한 시공 경험을 바탕으로 하는 전기공사 시공체계가 지속적으로 유지될 수 있도록 전기공사업을 가업상속공제 적용대상에 포함하여 원활한 가업의 상속을 지원하여 국가기간산업 인프라 구축이 지속적으로 유지될 수 있도록 하려는 것임(안 별표).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CCEF67C1D760428E8A86A52B7242F2",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -292221,18 +291629,10 @@
       "processingResult": "",
       "summary": "현행법은 소비자단체는 국가 및 지방자치단체의 소비자의 권익과 관련된 시책에 대한 건의 업무를 수행하고 물품 및 용역에 대하여 전반적인 소비자문제를 취급하는 등의 요건을 갖춘 경우 공정거래위원회 또는 지방자치단체에 등록할 수 있도록 하고 있으나, 소비자단체의 등록 요건으로서 갖추어야 하는 설비와 인력에 관한 기준을 대통령령으로 일률적으로 정하도록 하고 있음. 지방자치단체의 장이 관할 지역의 특수성 등을 고려하여 설비와 인력에 관한 기준을 대통령령으로 정하는 범위에서 해당 지방자치단체의 조례로 달리 정할 수 있도록 함으로써, 지역 여건에 맞는 맞춤형 규제 체계를 구축하고 자치입법권 보장을 강화하려는 것임(안 제29조제1항제3호).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F0426576FE7740D585AAB511E7EDCF",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -292257,18 +291657,10 @@
       "processingResult": "",
       "summary": "국가 균형발전과 국민의 복리 증진에 기여하기 위하여 종전의 전라남도와 광주광역시를 각각 폐지하고, 전남광주통합특별시를 설치하는 등의 내용으로 「전남광주통합특별시 설치를 위한 특별법」이 제정ㆍ시행(2026. 시행)됨에 따라, 지방자치단체 및 지방자치단체의 장의 범위에 ‘통합특별시장’을 명시하는 등 통합특별시의 출범에 따른 지방행정체제 개편 사항을 체계적으로 반영하려는 것임(안 제22조제2항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9B0FF6E21FC649F093768F4663804C",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -292937,30 +292329,10 @@
       "processingResult": "",
       "summary": "2021년부터 2026년 7월까지 임금체불, 근로조건 위반 등으로 고용허가가 취소되거나, 외국인근로자 사망에 따른 처벌 등으로 고용이 제한된 사업장에 환급된 출국만기보험등의 적립금이 1,699건, 약 15억 원에 이르고 있어 외국인근로자의 책임이 아닌 사유로 근로관계가 1년 미만에 종료되는 경우에도 출국만기보험등의 적립금이 외국인근로자를 위하여 사용되어야 한다는 지적이 있음. 피보험자등의 근무기간이 1년 미만인 경우로서 사용자의 임금체불이나 근로조건 위반 등으로 고용허가가 취소되어 근로관계가 종료된 때에는 출국만기보험등을 취급하는 금융기관은 고용노동부령으로 정하는 바에 따라 출국만기보험등에 적립된 금액을 한국산업인력공단에 이전하도록 함으로써 출국만기보험등의 적립금이 외국인근로자를 위하여 사용되도록 하려는 것임(안 제13조제5항 신설 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9FEDA8086BF94DA7A6B453002ACC3D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "진행단계",
-        "소관위원회",
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "진행단계",
-          "before": "접수",
-          "after": "소관위"
-        },
-        {
-          "label": "소관위원회",
-          "before": "위원회 배정 전",
-          "after": "기후에너지환경노동위원회"
-        },
-        {
-          "label": "처리내용",
-          "before": "이번 달 신규 확인",
-          "after": "접수 → 소관위"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -293545,18 +292917,10 @@
       "processingResult": "",
       "summary": "주주총회는 주식회사의 최고 의사결정기구로 이사의 선임·해임, 정관 변경, 합병·분할, 재무제표 승인 등 회사의 중요한 사항을 결정하고 경영진의 책임을 묻는 핵심적 제도임에도, 현재 대부분의 주권상장법인의 정기주주총회가 매년 3월 특정 시기에 집중 개최됨에 따라 국내외 기관투자자 등 일반주주가 회사별로 세밀하게 안건을 분석하여 내실 있게 의결권을 행사하는 것이 곤란한 상황임. 주권상장법인이 정기주주총회를 개최하고자 하는 경우, 주주총회 개최일에 대한 거래소 신고의무를 부여하고, 신고내용을 토대로 같은 날에 주주총회를 개최할 수 있는 수를 제한하여 주주총회가 효과적으로 분산될 수 있도록 하여, 국내외 기관투자자 등 일반주주들의 실질적 의결권 행사를 보장하려는 것임(안 제165조의21 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D17280639024448D951AD3E9D0C5FF",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -293581,18 +292945,10 @@
       "processingResult": "",
       "summary": "최근 유튜브 및 소셜미디어 등을 통하여 금융투자상품에 관한 정보를 제공하거나 특정 종목을 추천하는 이른바 ‘핀플루언서’의 영향력이 확대되고 있음. 투자자로부터 직접적인 대가를 받지 않고 광고ㆍ협찬 등의 방식으로 수익을 창출하는 투자정보 제공자의 경우 투자자문업 또는 유사투자자문업에 관한 규제의 직접적인 적용을 받지 않는 경우가 있어 투자자 보호에 사각지대가 발생할 우려가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5BEF733E256149F094D64109FBE4E2",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -293617,18 +292973,10 @@
       "processingResult": "",
       "summary": "최근 「상법」 개정을 통해 이사의 주주에 대한 충실의무가 도입되었으나, 이사의 주주총회 출석 의무는 명시되어 있지 아니함. 아울러 이사가 주주총회 출석 의무를 위반하거나 주권상장법인이 불출석 이사의 성명 및 불출석 사유를 공개하지 아니하거나 거짓으로 공개한 경우 금융위원회가 해당 주권상장법인에 대하여 필요한 조치를 할 수 있도록 하려는 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CAB9F16EF41F4C79B355A6CCB548BC",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -293653,18 +293001,10 @@
       "processingResult": "",
       "summary": "투자매매업자 또는 투자중개업자가 정보 제공을 희망하는 투자자에게 해당 투자자가 주주로서 권리를 행사할 수 있는 주권상장법인의 주주총회 개최 일시 및 장소, 회의의 목적사항, 의결권 행사 방법 및 기간 등에 관한 정보를 전자적 방법으로 제공하도록 하고, 투자자가 전자적 방법으로 의결권을 행사할 수 있는 경우 해당 의결권 행사에 필요한 정보시스템을 이용할 수 있도록 지원하려는 것임. 이를 통해 투자자의 주주총회 관련 정보 접근성 및 의결권 행사의 편의성을 높이고, 소액주주의 주주총회 참여를 활성화하여 실질적인 주주권 행사를 보장하려는 것임(안 제73조의2 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9340FCCD0FEE4EEC9DD8FCAA3FE317",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -293689,18 +293029,10 @@
       "processingResult": "",
       "summary": "영문공시 의무가 확대될 경우 전문 번역인력 확보, 번역비용 및 공시자료 검수 등에 따른 기업의 부담이 증가할 수 있으므로 기업의 규모 및 영문공시 역량 등을 고려한 제도적 지원이 필요함. 이를 통해 영문공시 확대에 따른 기업의 부담을 완화하고, 외국인 투자자의 정보 접의근성을 높여 실질적인 주주권 행사를 보장하는 한편, 국내 자본시장의 투명성과 국제적 경쟁력을 제고하려는 것임(안 제391조제2항제2호의2ㆍ제2호의3 및 같은 조 제3항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3D08274690704B97B7D817FAE08287",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -293725,18 +293057,10 @@
       "processingResult": "",
       "summary": "반면 주요국은 공개매수 단계에서 대상회사 이사회의 의견표명을 법적 의무로 규정하고 있음. 공개매수신고서가 제출된 주식등의 발행인이 그 공개매수에 관한 의견과 이유를 기재한 의견표명보고서를 제출하도록 의무화하고자 함.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BD689149A5EE402888FDBDD9DAD786",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -293761,18 +293085,10 @@
       "processingResult": "",
       "summary": "특히 LG화학의 사례와 같이 미래 유망성장산업인 2차 전지사업이 자회사로 이전된 후 상장되면서 모회사 주식가치가 떨어져 일반주주의 권익이 침해되었다는 지적이 제기되고 있음. 주권상장법인의 자회사를 별도 상장하는 경우, 해당 자회사의 상장 주식총수의 100분의 30 이상을 모회사의 주주에게 우선적으로 배정하도록 함으로써 사회사 상장에 따른 이익을 모회사 주주가 공유할 수 있도록 하여 모회사 일반주주의 권익을 보호하고자 함(안 제165조의7제4항 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_H2F6G0E8M0N5L1M1K1L4J4F3F6E1E4",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -297017,18 +296333,10 @@
       "processingResult": "",
       "summary": "현행법은 장애인 고용의무를 현저히 불이행한 국가ㆍ지방자치단체 및 사업주에 대하여 고용노동부장관이 그 내용을 공표할 수 있도록 규정하고 있으나, 명단공표의 구체적인 대상, 사전예고 및 소명 절차, 고용의무 이행지도, 공표 제외 기준 등 명단공표의 핵심 사항을 법률이 아닌 고용노동부 훈령인 「장애인 고용의무 불이행 명단공표제도 운영규정」으로 정하고 있어 장애인 고용 개선의 효과성이 떨어진다는 지적이 있음. 현재 훈령에서 구체화하고 있는 장애인 의무고용에 대한 명단공표 규정을 법률로 직접 규정함으로써, 명단공표의 핵심 사항에 대한 제도의 예측 가능성과 절차적 정당성을 확보하고 법적 안정성을 강화하려는 것임(안 제29조의2 신설, 제79조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2C6A0B9Z2A1Y1Z6H4H8G0E4F4D4E8",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -297753,18 +297061,10 @@
       "processingResult": "",
       "summary": "지방자치단체 수행 사무에 관한 지방의 자율성을 제고하고 중앙행정기관과 지방자치단체의 관계를 상호 협력적인 방향으로 설정하기 위하여 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 사업자에 대하여 시정권고를 하는 경우 종전에는 공정거래위원회에 ‘보고’하도록 하였던 것을 앞으로는 ‘통보’하도록 하려는 것임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_FFA3874009BE4BFC877B778AC39F1A",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -297789,18 +297089,10 @@
       "processingResult": "",
       "summary": "국가 균형발전과 국민의 복리 증진에 기여하기 위하여 종전의 전라남도와 광주광역시를 각각 폐지하고, 전남광주통합특별시를 설치하는 등의 내용으로 「전남광주통합특별시 설치를 위한 특별법」이 제정ㆍ시행(2026. 시행)됨에 따라, 지방자치단체 및 지방자치단체의 장의 범위에 ‘통합특별시장’을 명시하는 등 통합특별시의 출범에 따른 지방행정체제 개편 사항을 체계적으로 반영하려는 것임(안 제9조제3항제3호).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2BF8E9141A7944708DDFF936702CAD",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299001,18 +298293,10 @@
       "processingResult": "",
       "summary": "현행법은 간이과세자인 여객자동차운송사업자가 운송사업용으로 구입하는 자동차에 대하여 부담한 부가가치세액을 환급하는 특례를 두고 있으며 그 적용기한을 2027년 12월 31일까지로 규정하고 있음. 운송사업용 자동차에 대한 부가가치세 환급 특례의 적용기한을 2030년 12월 31일까지 3년 연장함으로써, 운송사업자의 경영 부담을 완화하고 안정적인 여객운송서비스의 제공을 지원하려는 것임(안 제105조의3제1항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BF3092B85AB446278BA96F3F6FC3FA",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299037,18 +298321,10 @@
       "processingResult": "",
       "summary": "이로 인하여 동일한 가격에 양도하더라도 개인 주주는 납부해야 할 양도소득세만큼 실질 양도차익이 줄어들게 되어, 모든 주주가 동일한 조건으로 주식을 매도할 수 있게 하려는 공개매수 제도의 취지와 달리 현행 과세체계가 개인 주주의 세부담만 늘리는 결과를 초래하고 있음. 증권시장에 상장된 주식을 공개매수에 응모하거나 주식매수청구권을 행사하여 양도하는 경우 해당 주식은 그 주식이 상장된 증권시장에서 거래되는 것으로 보아 장내 거래와의 과세형평을 맞추려는 것임(안 제104조의37 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_57B6F5A7EA0F4FC8B41E282301F329",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299073,18 +298349,10 @@
       "processingResult": "",
       "summary": "현행법은 한국자산관리공사 및 금융회사 등이 저신용자의 신용회복을 지원하는 신용회복목적회사에 2027년 12월 31일까지 출연하는 경우 그 출연금액을 해당 사업연도의 손금에 산입할 수 있도록 하고 있음. 고금리와 경기 둔화로 서민ㆍ저신용자의 채무 부담이 커지고 있는 상황에서 이 특례가 종료되면 한국자산관리공사 및 금융회사 등의 출연이 줄어들어 신용회복목적회사를 통한 부실채권 매입, 채무조정 및 지급보증 등 서민금융 지원이 위축될 우려가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_05A667B9A6204EE88668772D96F746",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299109,18 +298377,10 @@
       "processingResult": "",
       "summary": "현행법은 내국인이 연구개발 및 인력개발을 위하여 지출하는 비용에 대하여 세액공제를 적용함으로써 기업의 연구개발과 인력양성을 지원하고 있으며, 지원 대상은 기업이 자체적으로 수행하는 연구ㆍ인력개발 활동을 중심으로 하고 있음. 지역대학은 지역기업에 대한 인력공급에 중요한 역할을 담당함에도 기업이 산학협력 비용을 직접 부담할 세제상 유인이 부족하여, 계약학과ㆍ현장실습 등 실질적인 산학협력이 확대되는데 어려움이 있다는 지적이 제기되고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_K2I6I0Q9R1P7Q1O1N4N3V5V2U7V7T5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299145,18 +298405,10 @@
       "processingResult": "",
       "summary": "현행법은 거주자가 공공주택사업자에게 공공매입임대주택 건설을 위한 토지를 양도하는 경우 양도소득세의 100분의 10에 상당하는 세액을 감면하여 주고 있으나, 그 적용기한이 2027년 12월 31일로 만료될 예정임. 서민의 주거 안정을 위해서 공공임대주택을 꾸준히 공급하여야 하고, 이를 위해서는 토지의 확보가 중요하나 양도소득세 감면 특례가 종료되면 토지 소유자가 토지를 공공매입임대주택 부지로 제공할 유인이 줄어 공공임대주택의 공급이 위축될 우려가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F846C909634340118C4ECC5829F6BF",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299181,18 +298433,10 @@
       "processingResult": "",
       "summary": "임업은 농업과 함께 대한민국 생명산업으로서 공익적 기능을 수행하고 있음에도 불구하고, 자경(自耕)에 대한 양도소득세 감면 및 영농자녀에 대한 증여세 감면 등 현행법상 과세 감면이 농업에 비해 현저히 불리하게 적용되고 있음. 양도소득세 감면 대상을 전체 산지로 확대하고 작물재배업 및 임업용 종묘생산업에 사용된 산지의 경우 자경 기간 8년 충족 시 양도소득세 100%를 감면하도록 조정하며 그 외 산지에도 감면 비율을 확대 적용하고, 영농자녀에 대한 증여세 감면 대상 또한 전체 산지로 확대하여 임업인의 안정적인 경영 환경 조성 및 후계 임업인의 안정적인 산림 경영 승계를 지원하고자 함(안 제69조의4제1항 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_53163C6BCFD6427E83A24620EF98F0",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299217,18 +298461,10 @@
       "processingResult": "",
       "summary": "10만원을 초과하는 기부금에 대해서는 공제율이 낮아져 추가 기부에 대한 유인이 제한되고 해당 과세기간에 공제받지 못한 세액은 이월할 수 없어 기부자의 소득 수준 등에 따라 세제지원의 실효성이 낮아질 수 있다는 의견이 있음. 고향사랑 기부금에 대한 우대 공제율 적용 구간의 상한을 각각 10만원씩 상향하고 해당 과세기간에 공제받지 못한 세액은 10년간 이월하여 공제할 수 있도록 함으로써, 고향사랑 기부에 대한 세제지원을 확대하고 기부 활성화를 도모하려는 것임(안 제58조제1항 및 제4항 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4EB90D052D024392912A820B456B06",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299253,18 +298489,10 @@
       "processingResult": "",
       "summary": "원유 도입선을 다변화하려면 그동안 국내 정제시설에서 처리하기 어려웠던 초중질유 등 다양한 유종을 처리할 수 있는 설비를 갖추는 것이 필요함. 현행법은 국가전략기술 및 신성장ㆍ원천기술의 사업화시설과 연구개발시설에 대해서만 통합투자세액공제의 우대 공제율을 적용하고 있어, 석유 공급망 안정에 직접 기여하는 정제시설 투자는 우대 지원 대상에 포함되지 않고 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CAE7FDF11DE94E68BCBAADA3F51C87",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299289,18 +298517,10 @@
       "processingResult": "",
       "summary": "그럼에도 현행 특례는 준공 후 미분양주택에만 적용되고 곧 적용기한이 도과하며, 미분양주택 취득자에 대한 양도소득세 감면은 이미 적용기간을 경과하여 지방 주택시장 회복을 실효적으로 지원하기 어렵다는 지적이 있음. 수도권 밖의 지역에 있는 주택에 대한 양도소득세 및 종합부동산세 과세특례의 대상을 준공 후 미분양주택에서 미분양주택 전반으로 넓히고 적용기한을 2030년 12월 31일까지 연장하고, 2027년 1월 1일부터 2030년 12월 31일까지 사업주체 등으로부터 최초로 취득하는 수도권 밖의 지역에 있는 미분양주택에 대하여 양도소득세 과세특례를 규정함으로써, 지방 부동산 시장 회복에 이바지하려는 것임(안 제98조의9 및 제98조의10 신설).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8A0CC0E44A2548A48699A140D4E444",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -299325,18 +298545,10 @@
       "processingResult": "",
       "summary": "현행법은 장애인 표준사업장으로 인증받은 내국인에 대하여 일정 기간 소득세 또는 법인세를 감면하고, 해당 과세연도의 세액감면 한도를 장애인 상시근로자 수에 따라 산정하도록 규정하고 있음. 장애인 표준사업장의 세액감면 한도를 산정하기 위한 상시근로자의 범위에 근로기간이 3개월 이상인 장애인 근로자를 포함하도록 함으로써 실제 장애인 고용 실적을 세액감면 한도에 반영하고 장애인 고용에 대한 세제지원의 실효성을 높이려는 것임(안 제85조의6제7항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_43363D0FBB5547D8AA168B02D1BC9B",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -309749,18 +308961,10 @@
       "processingResult": "",
       "summary": "현행법은 안전 및 보건 확보의무의 주체인 ‘경영책임자등’을 ‘사업을 대표하고 사업을 총괄하는 권한과 책임이 있는 사람 또는 이에 준하여 안전보건에 관한 업무를 담당하는 사람’으로 규정하고 있음. 경영책임자등의 요건을 개정하여 ‘사업을 대표하고 사업을 총괄하는 권한과 책임이 있는 사람에 준하여 안전보건에 관한 업무를 담당하는 사람’이 있더라도 ‘사업을 대표하고 사업을 총괄하는 권한과 책임이 있는 사람’의 책임이 면책되는 것은 아님을 명확히 하여, 시민과 종사자의 생명ㆍ신체의 안전에 대한 보호를 강화하려는 것임(안 제2조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E3FBB92DDA5641DDA9E9701FB1834A",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310653,18 +309857,10 @@
       "processingResult": "",
       "summary": "현행법은 철강산업의 경쟁력 강화와 탄소중립 전환을 위하여 저탄소철강기술 및 인증, 관련 사업 지원과 재생철자원의 재자원화 등에 관한 사항을 규정하고 있음. 현행법상 특수강ㆍ특수합금 등 고부가가치 철강의 육성과 국가전략산업용 소재의 안정적인 공급기반 확충을 위한 지원체계가 미흡하고, 재생철자원의 수급 불안에 대응하기 위한 체계적인 관리 및 국내 공급기반 강화에도 한계가 있다는 의견이 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_514F6F7625444A1893431A9D9DDCB2",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310689,18 +309885,10 @@
       "processingResult": "",
       "summary": "“대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다.”는 헌법 제1조제2항의 정신에 따르면 법률의 주인은 국민이며, 누구나 이해하기 쉬운 법률을 만드는 것은 국민을 대표하는 입법기관인 국회의 의무라 할 수 있음. 개정안은 훈민정음 반포 580주년이자 한글날 기념 100주년을 맞아, 어려운 한자어, 외래어ㆍ외국어, 지나치게 축약된 표현 등 어렵거나 불명확한 법률용어를 알기 쉬운 우리말로 정비함으로써 법률에 대한 국민의 가독성과 접근성을 높이려는 것임(안 제11조제1항제1호 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4CCB740AEF8B4C6EA7330AD274A6F1",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310781,18 +309969,10 @@
       "processingResult": "",
       "summary": "의무 비율을 채우는 과정에서 기관의 정원 총량이 묶여 있어 신규 채용이 기존 인력 조정의 부담으로 이어질 수 있다는 우려도 제기되고 있음. 민간기업에는 청년 고용에 관한 의무가 없어, 공공부문만으로는 청년 고용 위기에 충분히 대응하기 어려운 실정임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_922B4C04641E4EADBAE94B90DFBC39",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310817,18 +309997,10 @@
       "processingResult": "",
       "summary": "현행법은 대통령령으로 정하는 공공기관과 지방공기업은 매년 정원의 100분의 3 이상에 해당하는 청년 미취업자를 고용하도록 의무화 하고 있음. 더욱이, 최근 공공기관과 지방공기업은 물론 민간 영역에서 인공지능(AI)을 활용한 업무영역과 직무범위가 크게 확대되고 있어 상대적으로 경력이 부족한 청년 대신 기존 경력 보유 인력 중심의 채용이 확대되는 추세임.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_85DBC519F7DB4C8AAD11FFC69C5281",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310853,18 +310025,10 @@
       "processingResult": "",
       "summary": "현행법은 국가 및 지방자치단체가 청년에게 직장체험 기회를 제공하도록 노력하고, 직장체험 기회 제공 사업에 참여하는 기업등이나 경제단체 또는 대학등에 소요 비용의 전부 또는 일부를 지원할 수 있도록 하고 있음. 직장체험에 참여한 청년이 취업을 준비할 때에는 사업의 수료 여부뿐만 아니라 어느 기관에서 얼마 동안 어떤 업무를 수행하였는지를 증명할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CFB2167B79844897B4CBF211E3A1A1",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310889,18 +310053,10 @@
       "processingResult": "",
       "summary": "기업이 성장하여 중견기업이 되면 고용 지원 대상에서 제외되므로, 중소기업에서 중견기업으로 전환한 기업의 청년 채용을 지속적으로 뒷받침할 수 있는 근거를 마련할 필요가 있음. 아울러, 비수도권에서 청년이 취업하고 근속할 수 있는 기회를 확대하기 위하여 비수도권 사업장에서 청년을 채용하는 중견기업에 대한 지원을 강화할 필요가 있음.",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_91250294D77C433A96EEB059B26B00",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310925,18 +310081,10 @@
       "processingResult": "",
       "summary": "현행법은 대통령령으로 정하는 공공기관과 지방공기업은 매년 정원의 100분의 3 이상에 해당하는 청년 미취업자를 고용하도록 의무화 하고 있음. 공공기관 및 지방공기업의 청년 미취업자 의무고용 비율을 정원의 100분의 3 이상에서 100분의 6 이상으로 상향하여 청년의 노동시장 진입을 지원하고자 함(안 제5조제1항 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3326107D924D45EDA27EA847279DE2",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310961,18 +310109,10 @@
       "processingResult": "",
       "summary": "최근 청년고용 여건이 어려운 상황에서 공공부문이 선도적으로 청년고용을 확대할 필요가 있다는 지적이 제기되고 있음. 공공기관 및 지방공기업의 청년고용 의무 비율을 100분의 3 이상에서 100분의 5 이상으로 높이면서 구조조정 등 불가피한 경우 다르게 정할 수 있도록 하고, 청년 미취업자 채용 실적이 부진한 공공기관 및 지방공기업의 경우 청년 고용 확대를 위한 계획을 수립하고 그 이행 결과를 보고하도록 하려는 것임(안 제5조제1항 및 제2항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2CC7EDDBE04F4691920A78B72A35A5",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -310997,18 +310137,10 @@
       "processingResult": "",
       "summary": "최근 청년층 취업자 감소와 고용률 하락이 장기화되는 등 청년고용 여건이 악화되면서 공공부문의 청년 의무고용 비율 상향 필요성이 대두되고 있음. 지방출자·출연기관을 청년 미취업자 고용 의무 대상에 포함하고, 의무고용 비율을 정원의 3% 이상 5% 이하의 범위에서 정원의 규모, 기관의 유형 및 인력 수급 여건 등을 고려하여 대통령령으로 정하도록 차등화하는 한편, 2년 연속 미이행 기관에 대한 고용 이행계획서 제출 요구 근거를 마련함으로써 공공부문 청년고용의무제의 실효성을 제고하려는 것임(안 제4조제2항제3호 및 제5조 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F84973055CE04E37A603D5E80C09DF",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -311509,18 +310641,10 @@
       "processingResult": "",
       "summary": "최근 냉장고ㆍ세탁기ㆍ에어컨 등 다양한 상품으로 장기 렌탈ㆍ구독거래가 확대되고 있음에도 품목별 고시 방식으로는 새로운 상품에 신속하게 대응하기 어려워 소비자가 총 부담비용과 상품가격을 충분히 비교하기 어려운 문제가 있음. 렌탈 및 구독 거래 중 계약기간 및 거래금액을 고려하여 대통령령으로 정하는 거래에 대해서는 소비자가 지급하여야 하는 총 금액과 상품의 판매가격 등 거래조건 비교에 필요한 사항을 중요정보로 고시하도록 의무화하고 이를 표시ㆍ광고하도록 함으로써, 렌탈ㆍ구독거래에서 소비자의 합리적인 선택을 지원하려는 것임(안 제4조제2항 및 제6항 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_073D2E1C286B48B0AD11AB9FA2278E",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -311545,18 +310669,10 @@
       "processingResult": "",
       "summary": "현행법은 소비자의 오인을 불러일으킬 수 있는 표시ㆍ광고 행위로서 거짓ㆍ과장되거나 기만적인 표시ㆍ광고행위, 부당하게 비교하거나 비방적인 표시ㆍ광고행위를 금지하고 있음. 허위의 가격과 비교하여 할인으로 표시ㆍ광고하는 행위, 실제거래가격에는 변동이 없음에도 불구하고 할인하는 것처럼 표시ㆍ광고하는 행위 등을 명확히 부당한 표시ㆍ광고행위로 규정함으로써 공정한 거래질서를 확립하고 소비자를 두텁게 보호하고자 함(안 제3조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_333F9AFF19DC4CA592409BDF636991",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -312001,18 +311117,10 @@
       "processingResult": "",
       "summary": "현행법은 원사업자가 수급사업자의 기술자료를 부당하게 요구하거나 유용하는 행위를 금지하면서 이에 대한 행정제재와 벌칙 및 수급사업자에 대한 손해배상에 관한 규정을 두고 있음. 원사업자의 기술자료 제공요구 및 유용에 대하여 과징금, 벌칙 및 징벌적 손해배상을 강화하고 기술유용피해사업자의 손해액의 추정에 기술자료를 개발하기 위한 연구비용도 추가함으로써 기술자료 탈취의 유인을 제거하고 공정한 하도급거래질서를 확립하고자 함(안 제25조의3, 제29조, 제35조 및 제35조의6 등).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F2F6E0C8D3L1M1K3K5J5H3I7Q4Q7O8",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "처리내용"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "처리내용",
-          "before": "접수 → 소관위",
-          "after": "이번 달 변동 없음"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -313549,18 +312657,10 @@
       "processingResult": "",
       "summary": "현행법의 양벌규정은 법인만을 적용 대상으로 규정하고 개인사업주를 누락하고 있음. 제27조 양벌규정의 적용 대상에 개인사업주를 포함하여 정비하려는 것임(안 제27조).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6862F305E7524D6AA56748F7710E86",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224636"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -313585,18 +312685,10 @@
       "processingResult": "",
       "summary": "현행법은 사업주에게 고객의 폭언, 폭행 등으로 인한 고객응대근로자의 건강장해를 예방하기 위한 조치 의무를 부과하고 있으나, AI 에이전트의 대리전화에 특화된 상담 종료권은 명시하고 있지 아니함. 사업주에게 AI 에이전트의 반복적 전화 등으로 인한 건강장해 예방조치 의무를 부과하고, 고객응대근로자가 AI의 대리전화임이 명확하게 확인되는 경우 본인과의 직접 통화를 요청하고 응하지 아니하면 상담을 종료할 수 있도록 하며, 정당한 상담 종료를 이유로 한 불리한 처우를 금지하려는 것임(안 제41조 및 제175조제4항제3호).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8D4E013E4D884EDC8B004DF9C66C4E",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224665"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     },
     {
       "month": "2027-01",
@@ -313621,18 +312713,10 @@
       "processingResult": "",
       "summary": "추가이자가 위축되면 조합원 배당, 영농자재 지원, 복지사업이 함께 줄어들 수 있음. 상호금융중앙회가 회원조합에 지급하는 추가정산이자의 손금산입 근거를 신설함(안 제73조의2제1항).",
       "sourceUrl": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7117D4D36D8A4961959DF3F51D893D",
-      "dailyChanged": true,
-      "dailyChangedDate": "2027-01-01",
-      "dailyChangeFields": [
-        "신규 확인"
-      ],
-      "dailyChangeDetails": [
-        {
-          "label": "신규 확인",
-          "before": "",
-          "after": "의안번호 2224633"
-        }
-      ]
+      "dailyChanged": false,
+      "dailyChangedDate": "",
+      "dailyChangeFields": [],
+      "dailyChangeDetails": []
     }
   ]
 }
